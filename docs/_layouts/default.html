@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">115</span><span>OPERATION <b>115</b></span></a>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/perks/' | relative_url }}">Perks</a>
+      <a href="{{ '/weapons/' | relative_url }}">Weapons</a>
+      <a href="{{ '/maps/' | relative_url }}">Maps</a>
+      <a href="{{ '/shi-no-numa-egg/' | relative_url }}">Shi quest</a>
+      <a href="{{ '/changelog/' | relative_url }}">Changelog</a>
+      <a href="{{ '/roadmap/' | relative_url }}">Roadmap</a>
+    </nav>
+  </header>
+  <main class="page-wrap">
+    <div class="page-heading">
+      <p class="eyebrow">BLACK OPS: ZOMBIES · PS5</p>
+      <h1>{{ page.title | default: site.title }}</h1>
+      {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+    </div>
+    <article class="content">{{ content }}</article>
+  </main>
+  <footer class="footer">
+    <span>Operation 115 · documentation draft</span>
+    <span>Unofficial fan project. No game files are hosted here.</span>
+  </footer>
+</body>
+</html>

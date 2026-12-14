@@ -1,0 +1,17 @@
+# Keep the public repository documentation-only.
+*.ff
+*.elf
+*.bin
+*.pkg
+*.exfat
+*.index
+*.zone
+*.iwi
+*.wav
+*.mp3
+*.xmodel*
+*.gsc
+*.py
+*.zip
+*.7z
+*.rar
