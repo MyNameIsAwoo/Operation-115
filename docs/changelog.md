@@ -1,13 +1,22 @@
 ---
 layout: default
 title: Changelog
-description: Build-by-build notes generated from the supplied Operation 115 test log.
+description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
-This page reproduces the supplied `TEST-LOG.md` build history through R211. Dates are retained where the source states them; missing dates are not inferred. Local filesystem paths and IP addresses have been redacted.
+## R277 · Loose Change
 
-# Operation 115 console test log
+Each perk machine pays 100 points once per match to the first player who goes prone in front of it. The collector hears the window-repair cash cue. The offline installer now patches a clean retail folder and keeps a verified backup.
+
+## Changes since R211
+
+The classic maps have separate Mystery Box pools and additional Pack-a-Punch variants. Perk upgrades now include Dying Wish in solo and co-op, revised Juggernog regeneration and three-second stuns for PhD and Dying Wish. The map-select completion markers have been removed.
+
+## Historical console test log · R1–R211
+
+Older settings and plans below may have changed. See the current [perk guide]({{ "/perks/" | relative_url }}) and [weapon pools]({{ "/weapons/" | relative_url }}).
+
 One line per console test: date, package, map, result.
 
 | Date | Package | Map | Result |

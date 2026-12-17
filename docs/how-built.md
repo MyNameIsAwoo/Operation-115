@@ -5,7 +5,7 @@ description: A high-level view of the local BO1 PS5 mod workflow.
 permalink: /how-built/
 ---
 
-Operation 115 is built as a set of local changes to the native PS5 game’s script and zone data. The repository for this site deliberately contains none of those game files or implementation scripts.
+Operation 115 is built as a set of local changes to the native PS5 game’s script and zone data. The repository includes the offline installer source. The release ZIP carries the differences needed to rebuild the files from a clean copy.
 
 ## Build pipeline
 
@@ -18,7 +18,7 @@ Operation 115 is built as a set of local changes to the native PS5 game’s scri
 
 ## Local tools mentioned by the source
 
-The project sources include Python builders such as `build_m2_test.py`, `o115_perk_upgrades.py`, asset helpers for the Shi cog and soul effects, and map-specific builders for Kino, Five, and Der Riese. Their names and roles are documented here at a high level; the scripts themselves are not included in this public-site draft.
+The project sources include Python builders such as `build_m2_test.py`, `o115_perk_upgrades.py`, asset helpers for the Shi cog and soul effects, and map-specific builders for Kino, Five, and Der Riese. Their names and roles are documented here at a high level; the scripts themselves are not included in the release.
 
 ## Reproducibility and limits
 

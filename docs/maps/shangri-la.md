@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Shangri-La
-description: Shared perk upgrades; progression status remains planned.
+description: Shared perk upgrades and Loose Change.
 permalink: /maps/shangri-la/
 ---
 
-The build log includes Shangri-La in the planned map-select completion marks and in the proposed prerequisite set for the future Moon quest. That prerequisite gate is not implemented in the R211 source. No custom Shangri-La quest is listed as complete.
+Shangri-La supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), including Dying Wish and the 100-point reward for going prone at each machine. R277 has no cross-map completion requirement.

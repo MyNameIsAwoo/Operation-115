@@ -10,11 +10,11 @@ permalink: /maps/
   <a class="card" href="{{ '/maps/verruckt/' | relative_url }}"><h3>Verrückt</h3><p>Blackout rounds and super-sprinter logic.</p></a>
   <a class="card" href="{{ '/maps/shi-no-numa/' | relative_url }}"><h3>Shi No Numa</h3><p>Custom multi-stage easter egg.</p></a>
   <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese</h3><p>PaP changes and a post-fly-trap finale.</p></a>
-  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten</h3><p>Shared perk upgrades; a custom quest is planned.</p></a>
+  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten</h3><p>Additional perk machines and shared upgrades.</p></a>
   <a class="card" href="{{ '/maps/five/' | relative_url }}"><h3>Five</h3><p>Shared perk upgrades and map-specific asset work.</p></a>
   <a class="card" href="{{ '/maps/ascension/' | relative_url }}"><h3>Ascension</h3><p>Shared perk upgrades.</p></a>
   <a class="card" href="{{ '/maps/call-of-the-dead/' | relative_url }}"><h3>Call of the Dead</h3><p>Shared perk upgrades.</p></a>
   <a class="card" href="{{ '/maps/shangri-la/' | relative_url }}"><h3>Shangri-La</h3><p>Shared perk upgrades.</p></a>
-  <a class="card" href="{{ '/maps/moon/' | relative_url }}"><h3>Moon</h3><p>Shared perk upgrades; a future cross-map quest gate is planned.</p></a>
+  <a class="card" href="{{ '/maps/moon/' | relative_url }}"><h3>Moon</h3><p>Shared upgrades and Loose Change.</p></a>
   <a class="card" href="{{ '/maps/dead-ops-arcade/' | relative_url }}"><h3>Dead Ops Arcade</h3><p>No map-specific changes are documented in the current log.</p></a>
 </div>

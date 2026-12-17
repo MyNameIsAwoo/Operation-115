@@ -1,4 +1,4 @@
-# Keep the public repository documentation-only.
+# Exclude local game files, build scripts and private packages.
 *.ff
 *.elf
 *.bin
@@ -15,3 +15,9 @@
 *.zip
 *.7z
 *.rar
+
+!installer/installer.py
+*.o115
+__pycache__/
+
+!installer/test_install.py

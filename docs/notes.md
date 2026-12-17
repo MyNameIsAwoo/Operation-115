@@ -1,25 +1,33 @@
 ---
 layout: default
 title: Notes & status conflicts
-description: Differences between source documents, later reports, and unresolved tests.
+description: Install, restore and check the R277 retail folder patch.
 permalink: /notes/
 ---
 
-This page records places where the supplied documents do not support a single confident status. No undocumented feature is presented as confirmed.
+## Install R277
 
-## Perk design revisions
+[Download the R277 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r277/Operation-115-R277.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
 
-- The current perk design describes Juggernog 2.0 as faster health regeneration. An earlier proposal added an extra hit; R7/R8 testing found normal Juggernog and the early upgrade took the same number of hits, so that design was dropped.
-- Quick Revive 2.0 was removed in R8, then reintroduced in R36 as a co-op-only upgrade. The current source comments and later design notes use the co-op-only version; solo Quick Revive remains stock self-revive.
+You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. Keep a separate copy of your original game and saves.
 
-## Weapon status discrepancy
+1. Extract the installer ZIP outside the game folder. Install 64-bit Python 3.12 if needed. No extra Python packages are required.
+2. Run **Check.cmd**. At the prompt, drag in the folder containing `eboot.bin`, `ampr_emu.index`, `sce_sys` and `zone`, then press Enter.
+3. Run **Install.cmd** with that same folder. Allow 2 GB of free space on the parent drive. The installer verifies all 27 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
+4. Wait for **Verified 27 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
 
-The R18 log records Browning pickup crashes, while R46/R47 later report that the Browning import worked on the four classic WaW maps. The recent handoff conversation reports another crash when using Browning-containing builds. The R211 log does not include a newer Browning diagnosis, so this site marks the weapon as needing fresh confirmation.
+To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r277-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
 
-## Completion persistence
+On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the extracted installer, then substitute `install` or `restore` for `check`. The installer works offline. It contains binary differences and requires the original files. The GitHub source ZIP lacks the release data.
 
-Shi’s quest completion is separately recorded as saved in R209 using a large `zombie_gibs` stat marker; the log notes that this path is unavailable in System Link/splitscreen. The map-select completion checks are a different feature. R210’s candidate profile setting read 0 after a full restart, and R211 is a diagnostic whose outcome has not yet been written to the log. Therefore the site does not claim that map-select check marks or the Moon quest gate work.
+## Video and display
 
-## Source date and scope
+- **Options → Field of View** offers 65°, 90°, 100° and 110°. Gameplay uses the selected FOV with adjusted first-person hand and weapon projection. The front-end camera stays at 65°.
+- **Safe Area** extends to 1.25 for displays that crop the HUD. Split-screen can return to a full-screen view after a player bleeds out.
+- The build requests **120 Hz** output on compatible systems and uncaps frame rate. Actual frame rate varies by scene and display.
+- Campaign and Zombies have motion blur, gameplay depth of field, scene distortion and spotlight entity shadows disabled. The build uses native PS5 saves.
+- The included multiplayer executable uses 90° FOV, uncapped frame rate and reduced motion blur, distortion and spotlight shadows. These executable changes are built in. Only FOV and safe area are adjustable in the menu described above.
 
-The supplied `TEST-LOG.md` has entries through R211. Some entries include dates and others do not. The generated changelog preserves dates stated in the source and does not infer missing dates. `KNOWN_ISSUES.md` contains earlier snapshots; later log entries can supersede them, while a later user report can reopen an issue.
+## Release status
+
+The previous perk balance was playtested through R276. R277 adds Loose Change. Its payout, co-op timing and cash sound still need a console playtest. Some development shortcuts remain in this build, including solo test points on Nacht and Shi No Numa when holding aim and melee together.

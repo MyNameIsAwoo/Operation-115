@@ -1,26 +1,40 @@
 ---
 layout: default
 title: Weapons & Pack-a-Punch
-description: WaW-inspired imports, per-map pools, PaP variants, and test status.
+description: The R277 box pools and Pack-a-Punch names.
 permalink: /weapons/
 ---
 
-Weapon entries are constrained by the native port’s load limits. The log reports a freeze when Nacht exceeded roughly 128 weapon entries, so the project moved imports into map-specific patches and keeps box pools different by map. The project rule is solo/co-op parity: each map’s pool should match in both modes.
+## Classic Mystery Boxes
 
-| Weapon or group | Documented custom work | Evidence/status |
-|---|---|---|
-| MG42 | WaW import with a PaP skin and map-specific inclusion | R47 reports the Shi pool without MG42; earlier and later builds test the import on Verrückt/Der Riese. Check the per-build log for revisions. |
-| PTRS-41 | WaW import, scoped overlay, sprint animation fixes, PaP material | R32/R33 confirm the scope overlay and Shi load; R41/R42 record animation fixes and an accepted sprint pose. |
-| Browning | WaW import, PaP engraving/skin, animation conversion | Early R18 builds crashed on pickup. R46/R47 later report the Browning working across classic WaW maps. A later user report says Browning-containing builds crashed again; this conflict is called out in Notes. |
-| M2 flamethrower | Imported weapon, custom fuel/ammo HUD work, PaP variant and flame tuning | R46/R47 document map inclusion and test results. The later handoff history reports missing audio and several unresolved fire/self-damage details; do not treat those as finished. |
-| Mosin-Nagant — **Kremlin Kiss** | Triple fire for the Pack-a-Punched version | R201 adds shared solo/co-op handling across maps; Nacht keeps its own handler. |
-| Scoped Mosin-Nagant — **Kremlin Sentry** | Scoped variant ported into other maps | R56 documents map placement; status depends on build. |
-| Panzerschreck | WaW weapon added to Der Riese’s pool | R56 documents the port and PaP work. |
-| Molotov | Custom projectile, damage, and fire effect work | The log contains multiple revisions and reports of missing fire/self-damage. See the entries before treating its final behavior as confirmed. |
-| Other PaP variants | Custom names, Der Riese-style camo, and weapon-specific effects | Examples in the source log include Winter’s Bite, Winter’s Watch, Longinus, and PaP Wunderwaffe recoloring. Exact pools vary by map/build. |
+The four World at War maps use distinct pools in solo and co-op. Counts include equipment and Wonder Weapons. The box awards base versions. Take eligible weapons to Pack-a-Punch for their upgrades.
 
-## Weapon-pool policy
+| Map | Rolls | Contents |
+| --- | ---: | --- |
+| Nacht der Untoten | 15 | Thompson, BAR, Sten, PPSh-41, Tokarev TT-30, sawed-off shotgun, scoped Kar98k, scoped Mosin-Nagant, Browning M1919, M2 Flamethrower, M1A1 Bazooka, Molotov, Ray Gun, MG42, MP40 |
+| Verrückt | 15 | Walther P38, MP40, Gewehr 43, STG-44, SVT-40, Mosin-Nagant, double-barreled shotgun, Thompson, bipod BAR, MG42, Browning M1919, Molotov, Ray Gun, PPSh-41, M2 Flamethrower |
+| Shi No Numa | 14 | Nambu Type 14, Type 100, Arisaka, Type 99 LMG, M1A1 Carbine, M1 Garand, Thompson, BAR, Trench Gun, PTRS-41, Browning M1919, M2 Flamethrower, Wunderwaffe DG-2, Ray Gun |
+| Der Riese | 16 | MP40, STG-44, FG42, Gewehr 43, Thompson, Type 100, Trench Gun, double-barreled shotgun, MG42, Browning M1919, DP-28, PTRS-41, Panzerschreck, Monkey Bomb, Wunderwaffe DG-2, Ray Gun |
 
-Nacht, Verrückt, Shi No Numa, and Der Riese each have distinct WaW/WWII-focused pools. The Ray Gun remains in each classic map’s box. The test log’s R47 entry records a Japan-leaning Shi pool and says HOWL confirmed it in-game. Later weapon additions must respect each map’s weapon-entry budget.
+## Pack-a-Punch armory
 
-The project includes no weapon models, textures, sound files, or fastfiles in this documentation repository.
+The imported weapons have revised first-person poses, reloads, firing audio and engraved silver finishes. The M2 has a fuel display. The Snuff Box fires both barrels together without the Dragon’s Breath effect.
+
+| Base | Upgrade | Base | Upgrade |
+| --- | --- | --- | --- |
+| Type 99 LMG | The 115th Ronin | DP-28 | Record Breaker |
+| Walther P38 | Double Agent | Nambu Type 14 | Blood Moon |
+| SVT-40 | SVT-LANA | M1A1 Bazooka | The Manhattan Project |
+| Arisaka | The Eviscerator | Tokarev TT-30 | Red Star |
+| Sten | Station X | PPSh-41 | The Reaper |
+| Mosin-Nagant | Kremlin Kiss | Scoped Mosin-Nagant | Kremlin Sentry |
+| Browning M1919 | B115 Accelerator | MG42 | Barracuda FU-A11 |
+| M2 Flamethrower | F1W Nitrogen Cooled | PTRS-41 | The Penetrator |
+| Sawed-off shotgun | The Snuff Box | Trench Gun | Gut Shot |
+| Double-barreled shotgun | 24 Bore Long Range | Panzerschreck | Longinus |
+| BAR | The Widow Maker | Bipod BAR | The Widow’s Nest |
+| Kar98k | Armageddon | Scoped Kar98k | Eye of Armageddon |
+| Thompson | Gibs-o-matic | M1A1 Carbine | Widdershins RC-1 |
+| Type 100 | 1001 Samurais | M1 Garand | M1000 |
+| FG42 | 420 Impeller | Gewehr 43 | G115 Compressor |
+| STG-44 | Spatz-447 + | | |

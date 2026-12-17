@@ -1,25 +1,29 @@
 ---
 layout: default
 title: Perk Upgrades 2.0
-description: Tier-two effects are earned by buying a perk you already own.
+description: Eight upgrades, Dying Wish and a shared payout at each machine.
 permalink: /perks/
 ---
 
-Per the current `PERK_UPGRADES.md` design and implementation notes, tier two costs twice the base perk price. Effects below describe the project’s current documented behavior; individual edge cases and co-op parity are recorded in the build log.
+## Perks and upgrades
 
-| Perk | Base role | Tier-two effect |
-|---|---|---|
-| Juggernog | More health before going down | Faster health regeneration. The early “extra hit” approach was dropped after console tests showed no reliable hit-count difference. |
-| Speed Cola | Faster reloads | Faster Mystery Box settle/spin and faster board repairs. Some scripted interactions are handled separately. |
-| Double Tap | Faster rate of fire | Fires a real second bullet for eligible bullet weapons; shotguns use 1.5× damage per pellet instead. Wonder weapons and unsupported weapon classes are excluded. |
-| Stamin-Up | Faster movement | Keeps sprint through reload and grenade-throw actions; also adjusts crouch/back/strafe movement as described in the implementation notes. |
-| PhD Flopper | Explosive protection | 1.25× explosive damage to zombies for qualifying damage types. |
-| Deadshot Daiquiri | Aim assistance | 1.25× headshot damage; 1.5× for sniper-class weapons. Wonder weapons are excluded. |
-| Mule Kick | Carry a third weapon | Saves the third weapon when downed and restores it after Mule Kick is bought again. A HUD marker indicates the Mule Kick weapon. |
-| Quick Revive | Faster self-revive in solo | In co-op, the documented tier-two upgrade revives teammates in 1 second from twice the normal reach. It is co-op only; solo Quick Revive remains the self-revive perk. |
+**Loose Change** is new in R277. Go prone at the front of a perk machine to collect **100 points** and hear the window-repair cash sound. Each machine pays the first eligible player once per match, even in co-op. Standing up, buying the perk or changing rounds won’t refill it. Pack-a-Punch is excluded.
 
-## Status
+Buy an owned perk again to upgrade it for twice its normal price, except for Quick Revive. The Pack-a-Punch hand animation plays first, then a colored glow appears around the perk icon.
 
-The build log records the perk upgrades working across the maps in R16, and later records additional fixes and co-op parity work. Quick Revive 2.0 was first removed and later brought back as a co-op-only upgrade. Read the dated entries in the [changelog]({{ '/changelog/' | relative_url }}) before treating a specific behavior as tested on a particular build.
+| Perk | Base benefit | Upgrade |
+| --- | --- | --- |
+| Juggernog | More health | Regeneration starts after 1 second, or 3 seconds on a red screen. Each tick restores 15% of maximum health. |
+| Speed Cola | Faster reloads | Faster weapon swaps, board repairs and Mystery Box spins. |
+| Double Tap | Higher fire rate | Eligible bullet hits deal 2× damage. Shotgun pellets deal 1.5×. The upgrade adds no extra shot or firing sound. |
+| Stamin-Up | Better sprint endurance | Faster walking and crouching. Aim-down-sights movement matches upgraded walking speed. Keep moving through reloads and grenade throws. Sprint remains limited. |
+| PhD Flopper | Explosive protection and a dive blast | 1.5× qualifying explosive damage and a wider dive blast. The dive stuns affected regular zombies for 3 seconds with a 10-second stun cooldown. |
+| Deadshot Daiquiri | Aim assistance | Eligible headshots deal 1.25× damage, or 1.5× with sniper rifles. |
+| Mule Kick | Third weapon slot | Marks the extra weapon on the HUD and saves it after a down for recovery when you rebuy Mule Kick. |
+| Quick Revive | Solo self-revive or faster teammate revives | Dying Wish costs 3,000 points in solo and co-op. Each player can buy three charges per match, one at a time. |
 
-The source design document describes the gold-outline/glow indicator and its later colored glow revisions. It also documents technical caveats for shared movement scales and per-map vending scripts.
+### Dying Wish
+
+A lethal hit consumes the charge and leaves you standing at 1 HP. A blue vignette and electrical sound mark the start of five seconds of protection. Nearby regular zombies in sight are stunned for three seconds without taking damage from the pulse. Health returns at the end of the window.
+
+Co-op players keep base Quick Revive. Solo players spend the base perk too. Solo Quick Revive still has three purchases, and the machine stays available for the third upgrade purchase. Each new purchase restores the upgrade glow after the animation.

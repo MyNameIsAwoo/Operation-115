@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Operation 115
-description: A community-built expansion and systems overhaul for Black Ops: Zombies on the native PS5 port.
+description: "A community-built expansion and systems overhaul for Black Ops: Zombies on the native PS5 port."
 permalink: /
 ---
 
@@ -9,10 +9,12 @@ permalink: /
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
   <p>Operation 115 is HOWL’s fan-made mod project for the native PS5 release of <em>Call of Duty: Black Ops</em> Zombies. It combines perk upgrades, weapon-pool changes, visual options, and a custom Shi No Numa quest.</p>
-  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R1–R211 documented</span></div>
+  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R277 · Loose Change</span></div>
 </section>
 
-> Unofficial fan project. This site documents the mod and hosts no game files, extracted assets, or install packages.
+**[Download R277](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r277/Operation-115-R277.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+
+Go prone in front of a perk machine to collect 100 points. Only the first player to go prone there gets paid.
 
 ## What’s in the project
 
@@ -38,11 +40,15 @@ These are local in-game test captures supplied for the project. They are illustr
   <a class="card" href="{{ '/maps/nacht/' | relative_url }}"><h3>Nacht der Untoten</h3><p>WaW weapon pool work, perk additions, and PaP changes.</p></a>
   <a class="card" href="{{ '/maps/verruckt/' | relative_url }}"><h3>Verrückt</h3><p>Super Sprinters, Blackout rounds, weapons, and perk additions.</p></a>
   <a class="card" href="{{ '/maps/shi-no-numa/' | relative_url }}"><h3>Shi No Numa</h3><p>Custom quest and a map-specific weapon pool.</p></a>
-  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese</h3><p>PaP changes and a developing post-fly-trap ending.</p></a>
+  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese</h3><p>PaP changes and an optional Fly Trap ending.</p></a>
 </div>
 
 <p><a href="{{ '/maps/' | relative_url }}">See all map pages →</a></p>
 
-## Project status
+## Video and display
 
-The source log reaches **R211**. R211 is a profile-persistence diagnostic, and its result is not recorded yet. Some older experiments were confirmed in-game; others remain pending or were later revised. Each map and feature page labels those distinctions. See the [complete build log]({{ '/changelog/' | relative_url }}) and [source notes]({{ '/notes/' | relative_url }}).
+- **Options → Field of View** offers 65°, 90°, 100° and 110°. Gameplay uses the selected FOV with adjusted first-person hand and weapon projection. The front-end camera stays at 65°.
+- **Safe Area** extends to 1.25 for displays that crop the HUD. Split-screen can return to a full-screen view after a player bleeds out.
+- The build requests **120 Hz** output on compatible systems and uncaps frame rate. Actual frame rate varies by scene and display.
+- Campaign and Zombies have motion blur, gameplay depth of field, scene distortion and spotlight entity shadows disabled. The build uses native PS5 saves.
+- The included multiplayer executable uses 90° FOV, uncapped frame rate and reduced motion blur, distortion and spotlight shadows. These executable changes are built in. Only FOV and safe area are adjustable in the menu described above.
