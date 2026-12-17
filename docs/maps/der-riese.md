@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Der Riese - Eclipse and Diary
+title: Der Riese - One Small Misstep
 description: Fly Trap, clock outage, breaker sequence, diary and teleporter finale.
 permalink: /maps/der-riese/
 ---

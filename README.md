@@ -45,7 +45,7 @@ Expand a quest to see the full walkthrough, including spoilers.
 </details>
 
 <details>
-<summary><strong>Der Riese - Eclipse and Diary</strong></summary>
+<summary><strong>Der Riese - One Small Misstep</strong></summary>
 
 1. **Complete the Fly Trap.** Shoot the control panel beyond the fence with a Pack-a-Punched weapon. Find and shoot both teddy bears and the monkey to finish hide-and-seek.
 2. **Shoot the clock.** Use the Wunderwaffe DG-2 or its upgraded version on the clock above the starting area. The lights go out and perk machines and Pack-a-Punch lock. Buy what you need before taking the shot.
@@ -56,7 +56,7 @@ Expand a quest to see the full walkthrough, including spoilers.
 </details>
 
 <details>
-<summary><strong>Shi No Numa - Charged Diary</strong></summary>
+<summary><strong>Shi No Numa - All According to Plan</strong></summary>
 
 1. Find Richtofen’s diary and tune the spawn radios in the indicated order. Shoot the four active hut radios in sequence with Pack-a-Punched bullets.
 2. Activate the panel and console, then strike the radio tower with the Wunderwaffe.

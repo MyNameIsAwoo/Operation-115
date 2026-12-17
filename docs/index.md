@@ -22,8 +22,8 @@ R367 adds a new quest to Kino der Toten and expands the Der Riese quest. It also
   <a class="card" href="{{ '/perks/' | relative_url }}"><h3>Perk Upgrades 2.0</h3><p>Rebuy owned perks for a tier-two effect. The documented effects vary by perk.</p></a>
   <a class="card" href="{{ '/weapons/' | relative_url }}"><h3>Weapons &amp; PaP</h3><p>WaW imports, map-specific pools, custom Pack-a-Punch names and effects.</p></a>
   <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten - Lights, Camera, Liftoff!</h3><p>Full walkthrough (contains spoilers).</p></a>
-  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese - Eclipse and Diary</h3><p>Full walkthrough (contains spoilers).</p></a>
-  <a class="card" href="{{ '/shi-no-numa-egg/' | relative_url }}"><h3>Shi No Numa - Charged Diary</h3><p>Full walkthrough (contains spoilers).</p></a>
+  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese - One Small Misstep</h3><p>Full walkthrough (contains spoilers).</p></a>
+  <a class="card" href="{{ '/shi-no-numa-egg/' | relative_url }}"><h3>Shi No Numa - All According to Plan</h3><p>Full walkthrough (contains spoilers).</p></a>
   <a class="card" href="{{ '/roadmap/' | relative_url }}"><h3>What’s next</h3><p>Current work, pending tests, and longer-term plans.</p></a>
 </div>
 
