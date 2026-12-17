@@ -131,7 +131,7 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 | Scoped Mosin-Nagant | Kremlin Sentry | Keeps bolt-action fire with greater penetration and a 10-round magazine. |
 | Browning M1919 | B115 Accelerator | Increased damage and belt capacity. |
 | MG42 | Barracuda FU-A11 | Increased damage and reserve ammo. |
-| M2 Flamethrower | F1W Nitrogen Cooled | Increased damage and fuel capacity. |
+| M2 Flamethrower | F1W Nitrogen Cooled | Shoots blue flames that linger on the ground. Increased damage and fuel capacity. |
 | PTRS-41 | The Penetrator | Increased damage and magazine capacity. |
 | Sawed-off shotgun | The Snuff Box | Fires both barrels at once for much higher damage at close range. |
 | Trench Gun | Gut Shot | Increased pellet damage and shell capacity. |
