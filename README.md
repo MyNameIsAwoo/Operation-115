@@ -1,27 +1,41 @@
-# Operation 115 R372
+# Operation 115 R374
 
-Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with three independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.
+Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with four independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.
 
-Play the quests on Kino der Toten, Der Riese, and Shi No Numa in any order. R372 restores Kino’s progress bars, adds a sound when you pick up quest items, and gives grenades and loose objects a solid floor in the hallway zombie spawn room.
+Play the quests on Ascension, Kino der Toten, Der Riese, and Shi No Numa in any order. R374 adds solo support to Ascension’s Easter egg, scales the co-op switch puzzle to your team size, and gives the crew a new reward and an optional ending.
 
-## Install R372
+## Install R374
 
-[Download the R372 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r372/Operation-115-R372.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
+[Download the R374 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r374/Operation-115-R374.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
 
 You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. If you have an earlier mod build, restore it with its own installer first or start with a clean copy. Keep a separate copy of your original game and saves.
 
 1. Extract the installer ZIP outside the game folder. Install 64-bit Python 3.12 if needed. No extra Python packages are required.
 2. Run **Check.cmd**. At the prompt, drag in the folder containing `eboot.bin`, `ampr_emu.index`, `sce_sys` and `zone`, then press Enter.
-3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 28 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
-4. Wait for **Verified 28 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
+3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 29 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
+4. Wait for **Verified 29 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
 
-To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r372-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
+To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r374-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
 
 On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the extracted installer, then substitute `install` or `restore` for `check`. The installer works offline. It contains binary differences and requires the original files. The GitHub source ZIP lacks the release data.
 
 ## Quest walkthroughs
 
 Expand a quest to see the full walkthrough, including spoilers.
+
+<details>
+<summary><strong>Ascension - Casimir Mechanism</strong></summary>
+
+1. **Move the generator.** Throw a Gersh Device next to the sparking generator outside the base entrance. When it disappears, head to the storage lander and follow the red power line to the computer.
+2. **Reroute the power.** Press Use at the monitor showing static. The screen changes to a logo.
+3. **Press the switches during a monkey round.** Look near Juggernog, Speed Cola, PhD Flopper and Stamin-Up. In solo, press any one switch. In co-op, each player must press a different switch within the same half second. If you hear the denial sound, regroup and try again.
+4. **Hold the pressure plate.** Get everyone onto the rocket launch pad and stay there for two minutes. Watch the wall clock. Leaving the area resets the timer.
+5. **Spell LUNA.** Start with the lander at the centrifuge. Call it to **Storage → Centrifuge → Catwalk → Storage** in that order. In solo, each letter counts when the lander touches down. In co-op, one player rides through the letters while another calls the lander from each destination. Buying a ride resets the sequence.
+6. **Free Gersh.** Throw a Gersh Device at the glowing spot near the storage lander. Before the black hole closes, fire the Pack-a-Punched Ray Gun and Pack-a-Punched Thundergun into it. In co-op, also detonate Matryoshka Dolls at the spot. Solo players can keep the Gersh Device in their tactical slot.
+7. **Collect all eight base perks.** Everyone receives missing perks in place of the 90-second Death Machine. Existing 2.0 upgrades stay active. Downed players receive their reward when they return to play.
+8. **Choose when to leave.** After Samantha screams, look for snow drifting from the portal where Gersh rose. You can keep playing as long as you like. To end the match, gather all living players nearby and have one player hold Use for two seconds. The Siberia escape ends the match without loading Call of the Dead.
+
+</details>
 
 <details>
 <summary><strong>Kino der Toten - Lights, Camera, Liftoff!</strong></summary>
@@ -163,6 +177,6 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 
 ## Build notes
 
-Offline tests verified installation and restoration of all 28 files. The Kino changes still need a console playtest. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
+Offline tests verified installation and restoration of all 29 files. The Ascension changes still need solo and co-op console playtests. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
 
 The offline solo Kino test shortcuts remain enabled. Looking straight up while holding Use can start a test trip. Looking straight down while holding melee can grant or refill the Thundergun. Avoid those holds during normal quest runs.

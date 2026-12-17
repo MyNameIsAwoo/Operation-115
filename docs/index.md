@@ -8,19 +8,20 @@ permalink: /
 <section class="hero">
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
-  <p>HOWL’s Operation 115 mod overhauls Zombies on the native PS5 version of <em>Call of Duty: Black Ops</em> with three independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.</p>
-  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R372 · Kino fixes</span></div>
+  <p>HOWL’s Operation 115 mod overhauls Zombies on the native PS5 version of <em>Call of Duty: Black Ops</em> with four independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.</p>
+  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R374 · Ascension</span></div>
 </section>
 
-**[Download R372](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r372/Operation-115-R372.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+**[Download R374](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r374/Operation-115-R374.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
 
-R372 restores Kino’s progress bars, adds a sound when you pick up quest items, and gives grenades and loose objects a solid floor in the hallway zombie spawn room.
+R374 adds solo support to Ascension’s Easter egg, scales the co-op switch puzzle to your team size, and gives the crew a new reward and an optional ending.
 
 ## What’s in the project
 
 <div class="cards">
   <a class="card" href="{{ '/perks/' | relative_url }}"><h3>Perk Upgrades 2.0</h3><p>Rebuy owned perks for a tier-two effect. The documented effects vary by perk.</p></a>
   <a class="card" href="{{ '/weapons/' | relative_url }}"><h3>Weapons &amp; PaP</h3><p>WaW imports, map-specific pools, custom Pack-a-Punch names and effects.</p></a>
+  <a class="card" href="{{ '/maps/ascension/' | relative_url }}"><h3>Ascension - Casimir Mechanism</h3><p>Solo and co-op walkthrough (contains spoilers).</p></a>
   <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten - Lights, Camera, Liftoff!</h3><p>Full walkthrough (contains spoilers).</p></a>
   <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese - One Small Misstep</h3><p>Full walkthrough (contains spoilers).</p></a>
   <a class="card" href="{{ '/shi-no-numa-egg/' | relative_url }}"><h3>Shi No Numa - Dear Diary...</h3><p>Full walkthrough (contains spoilers).</p></a>

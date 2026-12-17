@@ -5,6 +5,10 @@ description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
+## R374 · Ascension
+
+R374 adds solo support to Ascension’s Easter egg, scales the co-op switch puzzle to your team size, and gives the crew a new reward and an optional ending. [Read the walkthrough (spoilers)]({{ "/maps/ascension/" | relative_url }}).
+
 ## R372 · Kino fixes
 
 R372 restores Kino’s progress bars, adds a sound when you pick up quest items, and gives grenades and loose objects a solid floor in the hallway zombie spawn room. The launch signal text has been removed.

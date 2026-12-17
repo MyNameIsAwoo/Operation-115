@@ -1,22 +1,22 @@
 ---
 layout: default
 title: Installation and restore
-description: R372 offline retail folder installer.
+description: R374 offline retail folder installer.
 permalink: /notes/
 ---
 
-## Install R372
+## Install R374
 
-[Download the R372 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r372/Operation-115-R372.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
+[Download the R374 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r374/Operation-115-R374.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
 
 You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. If you have an earlier mod build, restore it with its own installer first or start with a clean copy. Keep a separate copy of your original game and saves.
 
 1. Extract the installer ZIP outside the game folder. Install 64-bit Python 3.12 if needed. No extra Python packages are required.
 2. Run **Check.cmd**. At the prompt, drag in the folder containing `eboot.bin`, `ampr_emu.index`, `sce_sys` and `zone`, then press Enter.
-3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 28 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
-4. Wait for **Verified 28 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
+3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 29 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
+4. Wait for **Verified 29 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
 
-To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r372-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
+To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r374-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
 
 On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the extracted installer, then substitute `install` or `restore` for `check`. The installer works offline. It contains binary differences and requires the original files. The GitHub source ZIP lacks the release data.
 
@@ -30,6 +30,6 @@ On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the
 
 ## Build notes
 
-Offline tests verified installation and restoration of all 28 files. The Kino changes still need a console playtest. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
+Offline tests verified installation and restoration of all 29 files. The Ascension changes still need solo and co-op console playtests. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
 
 The offline solo Kino test shortcuts remain enabled. Looking straight up while holding Use can start a test trip. Looking straight down while holding melee can grant or refill the Thundergun. Avoid those holds during normal quest runs.

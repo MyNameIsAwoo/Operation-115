@@ -1,12 +1,14 @@
 ---
 layout: default
 title: Playtest checklist
-description: R372 console checks.
+description: R374 console checks.
 permalink: /roadmap/
 ---
 
 ## Next playtests
 
+- Complete Ascension solo and with two, three and four players. Check switch timing, LUNA progress and the final weapon requirements.
+- Verify the perk reward after a revive. Test the portal effects, cancel a hold, then complete the group escape.
 - Throw grenades through Kino’s hallway window and check the floor at the rear openings.
 - Check item sounds and both construction progress bars.
 - Fire Mustang & Sally in Kino’s projection room with PhD 2.0 and the Thundergun in the second slot.

@@ -12,4 +12,4 @@ permalink: /maps/nacht/
 - WaW imports and custom PaP naming/material work are documented across the R24–R47 development series.
 - Earlier builds added machine locations and additional perk behavior.
 
-[See the R372 Mystery Box and Pack-a-Punch roster]({{ "/weapons/" | relative_url }}).
+[See the R374 Mystery Box and Pack-a-Punch roster]({{ "/weapons/" | relative_url }}).

@@ -58,10 +58,10 @@
   {
     "path": "zone/common/zombie_cosmodrome_patch.ff",
     "before": "24a79c76bb19407a70423a95ac13f7e44a4329e3526aa76e6f1f66dc2394456a",
-    "after": "a07be71e5f5331033b8e3ad3580a126f7878de880b03250dd44f8b282bf41e34",
-    "size": 1351328,
+    "after": "91b34994214accdf5689bd64a5e578275c718078f7ce35297cc313cc0dd2c347",
+    "size": 1353376,
     "delta": "07.o115",
-    "checksum": "a1932c9ea158b809cea9b49f7d92231cef23a8f618861abd5353aac55522b11a"
+    "checksum": "6522cccd825519700051df60ad4b39bc09ecb722017d34685d020246a375e09d"
   },
   {
     "path": "zone/common/zombie_pentagon_patch.ff",
@@ -216,11 +216,19 @@
     "checksum": "99a01ed1f450422de49e6a89dfc76f35b1b964bd649c2b8b83edadbb0d7f0b02"
   },
   {
+    "path": "zone/common/zombie_cosmodrome.ff",
+    "before": "616bfd432f36308da5c818422d80387f06e66b1fe76640f685fd90aae8a493d0",
+    "after": "6710d491184adda028af10a6fd50bf6b49eca62f7e0c0c80cf44c191111036cf",
+    "size": 64061536,
+    "delta": "27.o115",
+    "checksum": "a843ce5261290354cbacec1c3f019a1928646a95f9040acf1b4b063d1bc217f7"
+  },
+  {
     "path": "ampr_emu.index",
     "before": "f899918aa1805f84a54a737f582e143219a4c09ac887615208abe098cb7ab57b",
-    "after": "7c91148d01973228c0cfbea4074939ac114504a8a5beebd5c5804d9d611e2f34",
+    "after": "1a135fb59d992e3272e911199f96f0994407ba996c8c8e78d2bf67ade8e2aa2c",
     "size": 137520,
-    "delta": "27.o115",
-    "checksum": "85bd409a869c22cfde86144c8d8f999c5a3d04e16f0fda1bdbe1f998f0ff3cf3"
+    "delta": "28.o115",
+    "checksum": "6e4d35a593fe61099e59b14785d4d01ba54185642b1b1d12a1aa9b9e76788fa4"
   }
 ]
