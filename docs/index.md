@@ -8,19 +8,23 @@ permalink: /
 <section class="hero">
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
-  <p>Operation 115 is HOWL’s fan-made mod project for the native PS5 release of <em>Call of Duty: Black Ops</em> Zombies. It combines perk upgrades, weapon-pool changes, visual options, and a custom Shi No Numa quest.</p>
-  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R277 · Loose Change</span></div>
+  <p>Operation 115 is HOWL’s fan-made mod project for the native PS5 release of <em>Call of Duty: Black Ops</em> Zombies. It combines perk upgrades, weapon-pool changes, visual options, and quests on Kino der Toten, Der Riese and Shi No Numa.</p>
+  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R367 · Lunar Lander</span></div>
 </section>
 
-**[Download R277](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r277/Operation-115-R277.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+**[Download R367](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r367/Operation-115-R367.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
 
-Go prone in front of a perk machine to collect 100 points. Only the first player to go prone there gets paid.
+R367 adds a lunar lander escape to Kino and expands the Der Riese Fly Trap quest. It also fixes a PhD 2.0 crash with explosive weapons.
 
 ## What’s in the project
 
 <div class="cards">
   <a class="card" href="{{ '/perks/' | relative_url }}"><h3>Perk Upgrades 2.0</h3><p>Rebuy owned perks for a tier-two effect. The documented effects vary by perk.</p></a>
   <a class="card" href="{{ '/weapons/' | relative_url }}"><h3>Weapons &amp; PaP</h3><p>WaW imports, map-specific pools, custom Pack-a-Punch names and effects.</p></a>
+  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten quest</h3><p>Search the side rooms and prepare the lander.</p></a>
+  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese quest</h3><p>Read the breaker lamps and restore power.</p></a>
+  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten quest</h3><p>Search the side rooms and prepare the lander.</p></a>
+  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese quest</h3><p>Read the breaker lamps and restore power.</p></a>
   <a class="card" href="{{ '/shi-no-numa-egg/' | relative_url }}"><h3>Shi No Numa quest</h3><p>A multi-stage diary, cog, meteor, soul-tube, and horde quest.</p></a>
   <a class="card" href="{{ '/roadmap/' | relative_url }}"><h3>What’s next</h3><p>Current work, pending tests, and longer-term plans.</p></a>
 </div>
@@ -40,7 +44,7 @@ These are local in-game test captures supplied for the project. They are illustr
   <a class="card" href="{{ '/maps/nacht/' | relative_url }}"><h3>Nacht der Untoten</h3><p>WaW weapon pool work, perk additions, and PaP changes.</p></a>
   <a class="card" href="{{ '/maps/verruckt/' | relative_url }}"><h3>Verrückt</h3><p>Super Sprinters, Blackout rounds, weapons, and perk additions.</p></a>
   <a class="card" href="{{ '/maps/shi-no-numa/' | relative_url }}"><h3>Shi No Numa</h3><p>Custom quest and a map-specific weapon pool.</p></a>
-  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese</h3><p>PaP changes and an optional Fly Trap ending.</p></a>
+  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese</h3><p>Clock outage, breaker puzzle and diary finale.</p></a>
 </div>
 
 <p><a href="{{ '/maps/' | relative_url }}">See all map pages →</a></p>

@@ -5,6 +5,14 @@ description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
+## R367 · Lunar Lander
+
+Kino adds a randomized side-room quest, a shared all-perks reward and a launch sequence. Der Riese now continues after Fly Trap with a clock shot, four breakers and the diary. Stamin-Up 2.0 suppresses bob while aiming. PhD 2.0 retains its projectile radius boost and fixes the invalid memory read on explosive impacts.
+
+## R367 · Lunar Lander
+
+Kino adds a randomized side-room quest, a shared all-perks reward and a launch sequence. Der Riese now continues after Fly Trap with a clock shot, four breakers and the diary. Stamin-Up 2.0 suppresses bob while aiming. PhD 2.0 retains its projectile radius boost and fixes the invalid memory read on explosive impacts.
+
 ## R277 · Loose Change
 
 Each perk machine pays 100 points once per match to the first player who goes prone in front of it. The collector hears the window-repair cash cue. The offline installer now patches a clean retail folder and keeps a verified backup.

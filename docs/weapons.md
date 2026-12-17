@@ -1,7 +1,7 @@
 ---
 layout: default
-title: Weapons & Pack-a-Punch
-description: The R277 box pools and Pack-a-Punch names.
+title: Weapons and Pack-a-Punch
+description: Classic Mystery Box pools and Pack-a-Punch names.
 permalink: /weapons/
 ---
 
@@ -37,4 +37,6 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 | Thompson | Gibs-o-matic | M1A1 Carbine | Widdershins RC-1 |
 | Type 100 | 1001 Samurais | M1 Garand | M1000 |
 | FG42 | 420 Impeller | Gewehr 43 | G115 Compressor |
-| STG-44 | Spatz-447 + | | |
+| STG-44 | Spatz-447 + | MP40 | The Afterburner |
+| M1911 | Mustang & Sally | Ray Gun | Porter’s X2 Ray Gun |
+| Wunderwaffe DG-2 | Wunderwaffe DG-3 JZ | Thundergun | Zeus Cannon |

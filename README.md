@@ -1,45 +1,82 @@
-# Operation 115
+# Operation 115 R367
 
-A Zombies overhaul for the native PS5 port of **Call of Duty: Black Ops**. Upgrade eight perks, hunt for loose change with friends, explore four distinct classic weapon pools and escape Shi No Numa through a new quest.
+A Zombies overhaul for the native PS5 port of **Call of Duty: Black Ops**. Escape Kino on a lunar lander, bring the power back to Der Riese during an eclipse, or carry Richtofen’s diary through the Shi No Numa finale. Each quest can be played independently.
 
-## Install R277
+R367 includes eight perk upgrades, four classic Mystery Box pools, imported weapons and Pack-a-Punch variants. It also fixes the PhD Flopper 2.0 explosion-radius calculation that caused a crash with Mustang & Sally.
 
-[Download the R277 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r277/Operation-115-R277.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
+## Install R367
 
-You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. Keep a separate copy of your original game and saves.
+[Download the R367 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r367/Operation-115-R367.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
+
+You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. If you already have R277, restore it with its own installer first or start with a clean copy. Keep a separate copy of your original game and saves.
 
 1. Extract the installer ZIP outside the game folder. Install 64-bit Python 3.12 if needed. No extra Python packages are required.
 2. Run **Check.cmd**. At the prompt, drag in the folder containing `eboot.bin`, `ampr_emu.index`, `sce_sys` and `zone`, then press Enter.
-3. Run **Install.cmd** with that same folder. Allow 2 GB of free space on the parent drive. The installer verifies all 27 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
-4. Wait for **Verified 27 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
+3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 28 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
+4. Wait for **Verified 28 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
 
-To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r277-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
+To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r367-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
 
 On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the extracted installer, then substitute `install` or `restore` for `check`. The installer works offline. It contains binary differences and requires the original files. The GitHub source ZIP lacks the release data.
 
-## Maps and quests
+## Quest walkthroughs
 
-- **Nacht der Untoten** adds perk stations, Pack-a-Punch support and a classic arsenal including the Bazooka.
-- **Verrückt** has Blackout rounds, red-eyed super sprinters and a separate Mystery Box pool.
-- **Shi No Numa** has a full custom quest. Follow Richtofen’s diary through the radio puzzle, tower strike, fishing, Flogger, hellhound souls, meteor and final horde to escape by teleporter. [Read the walkthrough](docs/shi-no-numa-egg.md).
-- **Der Riese** recognizes custom Pack-a-Punched variants for the Fly Trap opening step. After the quest, bring all living players to teleporter C for the optional ending.
-- **Kino der Toten, Five and Ascension** have additional perk stations. **Call of the Dead, Shangri-La and Moon** also use the shared perk upgrades. Dead Ops Arcade is outside this overhaul.
+<details>
+<summary><strong>Kino der Toten · Lunar lander</strong> · Spoilers</summary>
 
-Map-select completion stars and cross-map completion tracking have been removed. The custom Shi No Numa quest can be played independently.
+1. **Power and link.** Turn on the power and link the stage teleporter to the lobby pad. You can start on any round. Re-link when needed.
+2. **Search the side rooms.** After 30 seconds in Pack-a-Punch, you get 10 seconds to search. Look directly at the item up close and press Use. Each pickup has four possible locations. Its location stays the same if you miss it.
+
+   | Side room | Objective |
+   | --- | --- |
+   | Samantha’s clean bedroom | Pick up the fuse. |
+   | Samantha’s ruined bedroom | Pick up the lander control module. |
+   | Interrogation room | Pick up the helmet. |
+   | Pentagon | Use the model rocket and listen for the launch. No jumping is required. |
+
+3. **Complete one objective per round.** The order is random. Unfinished rooms get priority. Co-op riders land separately, so call out what you find. The first success counts for everyone. A miss lets you retry after cooldown in the same round. A switch sound marks the next unlock. You can still use Pack-a-Punch between objectives. If there are more riders than unfinished rooms, some riders will visit completed rooms.
+4. **Collect the reward.** When the group returns to the lobby after the fourth objective, every living, standing player gets all eight base perks once, including teammates who stayed behind. Existing upgrades stay active. Other 2.0 upgrades still cost points. The reward does not prevent perk loss on a down.
+5. **Choose when to leave.** From the next round onward, have Richtofen activate the teleporter with the team on the pad. Bring a loaded Thundergun or Zeus Cannon. After Pack-a-Punch, shoot the white boarded door at the end of the hallway before the return trip. Watch the barricade behind you.
+6. **Prepare the lander.** Insert the fuse into the cabinet beside the fallen projector. The hatch opens and the screen rises. Place the helmet at the suit station, release Use, then have Richtofen hold Use for three seconds to suit up. Hold Use for three seconds at the center of the lander to install the module. Damage interrupts timed actions.
+7. **Launch.** Gather all living riders on the pad. The suited Richtofen presses Use to launch and end the match.
+
+</details>
+
+<details>
+<summary><strong>Der Riese · Eclipse and diary</strong> · Spoilers</summary>
+
+1. **Complete the Fly Trap.** Shoot the control panel beyond the fence with a Pack-a-Punched weapon. Find and shoot both teddy bears and the monkey to finish hide-and-seek.
+2. **Shoot the clock.** Use the Wunderwaffe DG-2 or its upgraded version on the clock above the starting area. The lights go out and perk machines and Pack-a-Punch lock. Buy what you need before taking the shot.
+3. **Read the four breaker lamps.** Count the red flashes in each repeating cycle. Hold Use at the switches in order from one flash through four. A correct switch turns green. A wrong switch resets the sequence, so start again at one flash. The order changes between matches.
+4. **Place Richtofen’s diary.** Follow the blue glow to the diary spot near the teleporter. Face it and hold Use for one second. Power returns, the sky changes and the team receives the base perks. You can keep playing before triggering the ending.
+5. **Overload the teleporter.** Gather every living player on the pad with the “teleport to the Moon” prompt. Hold Use for half a second. When the sparks appear, the same player must fire the Wunderwaffe within one second. Stay on the pad. If you miss, wait for the reset, release Use and try again. Success ends the match with a teleport sequence. It does not load the Moon map.
+
+</details>
+
+<details>
+<summary><strong>Shi No Numa · Charged diary</strong> · Spoilers</summary>
+
+1. Find Richtofen’s diary and tune the spawn radios in the indicated order. Shoot the four active hut radios in sequence with Pack-a-Punched bullets.
+2. Activate the panel and console, then strike the radio tower with the Wunderwaffe.
+3. Fish up the cog, blood it under the Flogger, and cleanse it with hellhound souls. Wait for the round to end before fitting the silver cog to the locker.
+4. Retrieve the tube. Shoot the meteor with the upgraded Wunderwaffe and charge the tube with souls.
+5. Place the tube and diary on the desk. Have Richtofen collect the charged diary to award the perks. Survive the escalating horde and activate the powered teleporter to escape.
+
+</details>
 
 ## Perks and upgrades
 
-**Loose Change** is new in R277. Go prone at the front of a perk machine to collect **100 points** and hear the window-repair cash sound. Each machine pays the first eligible player once per match, even in co-op. Standing up, buying the perk or changing rounds won’t refill it. Pack-a-Punch is excluded.
+**Loose Change** Go prone at the front of a perk machine to collect **100 points** and hear the window-repair cash sound. Each machine pays the first eligible player once per match, even in co-op. Standing up, buying the perk or changing rounds won’t refill it. Pack-a-Punch is excluded.
 
-Buy an owned perk again to upgrade it for twice its normal price, except for Quick Revive. The Pack-a-Punch hand animation plays first, then a colored glow appears around the perk icon.
+Buy an owned perk again to upgrade it for twice its normal price, except for Quick Revive. A colored glow indicates an upgraded perk.
 
 | Perk | Base benefit | Upgrade |
 | --- | --- | --- |
 | Juggernog | More health | Regeneration starts after 1 second, or 3 seconds on a red screen. Each tick restores 15% of maximum health. |
 | Speed Cola | Faster reloads | Faster weapon swaps, board repairs and Mystery Box spins. |
 | Double Tap | Higher fire rate | Eligible bullet hits deal 2× damage. Shotgun pellets deal 1.5×. The upgrade adds no extra shot or firing sound. |
-| Stamin-Up | Better sprint endurance | Faster walking and crouching. Aim-down-sights movement matches upgraded walking speed. Keep moving through reloads and grenade throws. Sprint remains limited. |
-| PhD Flopper | Explosive protection and a dive blast | 1.5× qualifying explosive damage and a wider dive blast. The dive stuns affected regular zombies for 3 seconds with a 10-second stun cooldown. |
+| Stamin-Up | Better sprint endurance | Faster walking and crouching. Aim-down-sights movement matches upgraded walking speed. Keep moving through reloads and grenade throws. Aiming suppresses movement bob. Sprint remains limited. |
+| PhD Flopper | Explosive protection and a dive blast | 1.5× qualifying explosive damage and 25% more radius on qualifying projectile explosions. The dive stuns affected regular zombies for 3 seconds with a 10-second stun cooldown. |
 | Deadshot Daiquiri | Aim assistance | Eligible headshots deal 1.25× damage, or 1.5× with sniper rifles. |
 | Mule Kick | Third weapon slot | Marks the extra weapon on the HUD and saves it after a down for recovery when you rebuy Mule Kick. |
 | Quick Revive | Solo self-revive or faster teammate revives | Dying Wish costs 3,000 points in solo and co-op. Each player can buy three charges per match, one at a time. |
@@ -82,7 +119,9 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 | Thompson | Gibs-o-matic | M1A1 Carbine | Widdershins RC-1 |
 | Type 100 | 1001 Samurais | M1 Garand | M1000 |
 | FG42 | 420 Impeller | Gewehr 43 | G115 Compressor |
-| STG-44 | Spatz-447 + | | |
+| STG-44 | Spatz-447 + | MP40 | The Afterburner |
+| M1911 | Mustang & Sally | Ray Gun | Porter’s X2 Ray Gun |
+| Wunderwaffe DG-2 | Wunderwaffe DG-3 JZ | Thundergun | Zeus Cannon |
 
 ## Video and display
 
@@ -92,10 +131,8 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 - Campaign and Zombies have motion blur, gameplay depth of field, scene distortion and spotlight entity shadows disabled. The build uses native PS5 saves.
 - The included multiplayer executable uses 90° FOV, uncapped frame rate and reduced motion blur, distortion and spotlight shadows. These executable changes are built in. Only FOV and safe area are adjustable in the menu described above.
 
-## Release status
+## Build notes
 
-The previous perk balance was playtested through R276. R277 adds Loose Change. Its payout, co-op timing and cash sound still need a console playtest. Some development shortcuts remain in this build, including solo test points on Nacht and Shi No Numa when holding aim and melee together.
+This release matches the R367 development setup. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
 
-[Development history](docs/changelog.md) · [Installation and testing notes](docs/notes.md)
-
-Operation 115 is an unofficial fan mod by HOWL. The original game is required. The repository contains the installer source and guide. Download the matching patch data from Releases.
+The offline solo Kino test shortcuts remain enabled. Looking straight up while holding Use can start a test trip. Looking straight down while holding melee can grant or refill the Thundergun. Avoid those holds during normal quest runs.

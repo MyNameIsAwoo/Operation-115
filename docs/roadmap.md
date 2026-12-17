@@ -1,14 +1,12 @@
 ---
 layout: default
-title: Roadmap
-description: What remains to verify after R277.
+title: Playtest checklist
+description: R367 console checks.
 permalink: /roadmap/
 ---
 
 ## Next playtests
 
-- Compare the cash cue at an unpowered machine with a paid window repair.
-- In co-op, approach a machine together and check that only one player earns 100. Try again after a round change, then start a fresh match.
-- Check each custom cabinet and the stock machines on the ten survival maps.
-
-Map-select stars and cross-map completion gates are no longer planned for this build.
+- Fire Mustang & Sally in Kino’s projection room with PhD 2.0 and the Thundergun in the second slot.
+- Check the four side-room objectives in co-op and confirm the lobby reward reaches teammates who stayed behind.
+- Test the Der Riese breaker reset and group launch timing.

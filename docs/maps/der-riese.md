@@ -1,17 +1,14 @@
 ---
 layout: default
 title: Der Riese
-description: PaP changes and an experimental ending after the stock fly-trap quest.
+description: Fly Trap, clock outage, breaker sequence, diary and teleporter finale.
 permalink: /maps/der-riese/
 ---
 
-## Documented work
+## Eclipse and diary walkthrough
 
-- Shared perk upgrades, imported WaW weapons, PaP material changes, and a purple Wunderwaffe effect.
-- A custom ending was added after the stock fly-trap egg: stand on teleporter C, activate with Use and a Wunderwaffe shot, then overload, teleport, and exit as a win.
-- R204 records HOWL’s identification of teleporter C as pad 0. R205 corrects the Der Riese weapon name check. R206 reports that the ending worked in a test.
-- R207 changes the ending to require all living players on the pad and disables the stock return trigger after the fly-trap egg.
-
-## Status
-
-The R206 ending test worked before the R207 all-player/pad-trigger refinements. R207’s final refinements have no separate successful result recorded in the log. The expanded diary, meteor-rock charging, eclipse, and Moon-dial quest is a **plan, not yet built** (dated Dec. 14, 2026).
+1. **Complete the Fly Trap.** Shoot the control panel beyond the fence with a Pack-a-Punched weapon. Find and shoot both teddy bears and the monkey to finish hide-and-seek.
+2. **Shoot the clock.** Use the Wunderwaffe DG-2 or its upgraded version on the clock above the starting area. The lights go out and perk machines and Pack-a-Punch lock. Buy what you need before taking the shot.
+3. **Read the four breaker lamps.** Count the red flashes in each repeating cycle. Hold Use at the switches in order from one flash through four. A correct switch turns green. A wrong switch resets the sequence, so start again at one flash. The order changes between matches.
+4. **Place Richtofen’s diary.** Follow the blue glow to the diary spot near the teleporter. Face it and hold Use for one second. Power returns, the sky changes and the team receives the base perks. You can keep playing before triggering the ending.
+5. **Overload the teleporter.** Gather every living player on the pad with the “teleport to the Moon” prompt. Hold Use for half a second. When the sparks appear, the same player must fire the Wunderwaffe within one second. Stay on the pad. If you miss, wait for the reset, release Use and try again. Success ends the match with a teleport sequence. It does not load the Moon map.
