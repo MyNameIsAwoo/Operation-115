@@ -1,6 +1,6 @@
 # Operation 115 R367
 
-A Zombies overhaul for the native PS5 port of **Call of Duty: Black Ops**. Escape Kino on a lunar lander, bring the power back to Der Riese during an eclipse, or carry Richtofen’s diary through the Shi No Numa finale. Each quest can be played independently.
+A Zombies overhaul for the native PS5 port of **Call of Duty: Black Ops**. Kino der Toten, Der Riese and Shi No Numa each have a custom Easter egg quest. Play them in any order.
 
 R367 includes eight perk upgrades, four classic Mystery Box pools, imported weapons and Pack-a-Punch variants. It also fixes the PhD Flopper 2.0 explosion-radius calculation that caused a crash with Mustang & Sally.
 

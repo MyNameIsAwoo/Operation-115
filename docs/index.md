@@ -14,16 +14,16 @@ permalink: /
 
 **[Download R367](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r367/Operation-115-R367.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
 
-R367 adds a lunar lander escape to Kino and expands the Der Riese Fly Trap quest. It also fixes a PhD 2.0 crash with explosive weapons.
+R367 adds a new quest to Kino der Toten and expands the Der Riese quest. It also fixes a PhD 2.0 crash with explosive weapons.
 
 ## What’s in the project
 
 <div class="cards">
   <a class="card" href="{{ '/perks/' | relative_url }}"><h3>Perk Upgrades 2.0</h3><p>Rebuy owned perks for a tier-two effect. The documented effects vary by perk.</p></a>
   <a class="card" href="{{ '/weapons/' | relative_url }}"><h3>Weapons &amp; PaP</h3><p>WaW imports, map-specific pools, custom Pack-a-Punch names and effects.</p></a>
-  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten - Lights, Camera, Liftoff!</h3><p>Search the side rooms and prepare the lander.</p></a>
-  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese - Eclipse and Diary</h3><p>Read the breaker lamps and restore power.</p></a>
-  <a class="card" href="{{ '/shi-no-numa-egg/' | relative_url }}"><h3>Shi No Numa - Charged Diary</h3><p>A multi-stage diary, cog, meteor, soul-tube, and horde quest.</p></a>
+  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten - Lights, Camera, Liftoff!</h3><p>Full walkthrough (contains spoilers).</p></a>
+  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese - Eclipse and Diary</h3><p>Full walkthrough (contains spoilers).</p></a>
+  <a class="card" href="{{ '/shi-no-numa-egg/' | relative_url }}"><h3>Shi No Numa - Charged Diary</h3><p>Full walkthrough (contains spoilers).</p></a>
   <a class="card" href="{{ '/roadmap/' | relative_url }}"><h3>What’s next</h3><p>Current work, pending tests, and longer-term plans.</p></a>
 </div>
 
@@ -42,7 +42,7 @@ These are local in-game test captures supplied for the project. They are illustr
   <a class="card" href="{{ '/maps/nacht/' | relative_url }}"><h3>Nacht der Untoten</h3><p>WaW weapon pool work, perk additions, and PaP changes.</p></a>
   <a class="card" href="{{ '/maps/verruckt/' | relative_url }}"><h3>Verrückt</h3><p>Super Sprinters, Blackout rounds, weapons, and perk additions.</p></a>
   <a class="card" href="{{ '/maps/shi-no-numa/' | relative_url }}"><h3>Shi No Numa</h3><p>Custom quest and a map-specific weapon pool.</p></a>
-  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese</h3><p>Clock outage, breaker puzzle and diary finale.</p></a>
+  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese</h3><p>Expanded Easter egg quest.</p></a>
 </div>
 
 <p><a href="{{ '/maps/' | relative_url }}">See all map pages →</a></p>

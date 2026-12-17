@@ -7,7 +7,7 @@ permalink: /changelog/
 
 ## R367 · Lights, Camera, Liftoff!
 
-Kino adds a randomized side-room quest, a shared all-perks reward and a launch sequence. Der Riese now continues after Fly Trap with a clock shot, four breakers and the diary. Stamin-Up 2.0 suppresses bob while aiming. PhD 2.0 retains its projectile radius boost and fixes the invalid memory read on explosive impacts.
+R367 adds a new quest to Kino der Toten and expands the Der Riese quest. Stamin-Up 2.0 suppresses bob while aiming. PhD 2.0 retains its projectile radius boost and fixes the invalid memory read on explosive impacts.
 
 ## R277 · Loose Change
 
