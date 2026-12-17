@@ -133,7 +133,7 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 | MG42 | Barracuda FU-A11 | Increased damage and reserve ammo. |
 | M2 Flamethrower | F1W Nitrogen Cooled | Increased damage and fuel capacity. |
 | PTRS-41 | The Penetrator | Increased damage and magazine capacity. |
-| Sawed-off shotgun | The Snuff Box | Fires both barrels at once without incendiary rounds. |
+| Sawed-off shotgun | The Snuff Box | Fires both barrels at once. |
 | Trench Gun | Gut Shot | Increased pellet damage and shell capacity. |
 | Double-barreled shotgun | 24 Bore Long Range | Increased pellet damage. |
 | Panzerschreck | Longinus | Increased direct-hit damage and reserve ammo. |
