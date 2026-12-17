@@ -24,7 +24,7 @@ On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the
 Expand a quest to see the full walkthrough, including spoilers.
 
 <details>
-<summary><strong>Kino der Toten - Lights, Camera, Liftoff</strong></summary>
+<summary><strong>Kino der Toten - Lights, Camera, Liftoff!</strong></summary>
 
 1. **Power and link.** Turn on the power and link the stage teleporter to the lobby pad. You can start on any round. Re-link when needed.
 2. **Search the side rooms.** After 30 seconds in Pack-a-Punch, you get 10 seconds to search. Look directly at the item up close and press Use. Each pickup has four possible locations. Its location stays the same if you miss it.
