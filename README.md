@@ -58,11 +58,19 @@ Expand a quest to see the full walkthrough, including spoilers.
 <details>
 <summary><strong>Shi No Numa - All According to Plan</strong></summary>
 
-1. Find Richtofen’s diary and tune the spawn radios in the indicated order. Shoot the four active hut radios in sequence with Pack-a-Punched bullets.
-2. Activate the panel and console, then strike the radio tower with the Wunderwaffe.
-3. Fish up the cog, blood it under the Flogger, and cleanse it with hellhound souls. Wait for the round to end before fitting the silver cog to the locker.
-4. Retrieve the tube. Shoot the meteor with the upgraded Wunderwaffe and charge the tube with souls.
-5. Place the tube and diary on the desk. Have Richtofen collect the charged diary to award the perks. Survive the escalating horde and activate the powered teleporter to escape.
+1. Find Richtofen’s diary and hold Use to pick it up.
+2. Tune the spawn-room radios in the order indicated by the cues.
+3. Shoot the four hidden hut radios with Pack-a-Punched bullets. Only one radio is active at a time.
+4. Activate the panel and console.
+5. Shoot the radio tower with the Wunderwaffe. Watch for an electrical flash to confirm the hit.
+6. Use the fishing pole at the active fishing spot to reel in the cog.
+7. Place the cog under the Flogger, activate the trap, then collect the bloodied cog.
+8. Kill hellhounds near the cog to cleanse it. Collect the silver cog and wait for the round to end.
+9. Fit the silver cog to the locker and retrieve the tube.
+10. Shoot the meteor with the Pack-a-Punched Wunderwaffe and collect souls there to charge the tube.
+11. Place the tube and diary on the desk. Activate the desk, then have Richtofen pick up the charged diary to grant everyone all perks.
+12. Survive the escalating waves of zombies and hellhounds.
+13. Activate the powered teleporter pad to escape.
 
 </details>
 
