@@ -89,13 +89,16 @@ Buy an owned perk again to upgrade it for twice its normal price, except for Qui
 | PhD Flopper | Explosive protection and a dive blast | 1.5× qualifying explosive damage and 25% more radius on qualifying projectile explosions. The dive stuns affected regular zombies for 3 seconds with a 10-second stun cooldown. |
 | Deadshot Daiquiri | Aim assistance | Eligible headshots deal 1.25× damage, or 1.5× with sniper rifles. |
 | Mule Kick | Third weapon slot | Marks the extra weapon on the HUD and saves it after a down for recovery when you rebuy Mule Kick. |
-| Quick Revive | Solo self-revive or faster teammate revives | Dying Wish costs 3,000 points in solo and co-op. Each player can buy three charges per match, one at a time. |
+| Quick Revive | Self-revive in solo or faster teammate revives in co-op | **Dying Wish** prevents a lethal hit from downing you. Stay standing at 1 HP with 5 seconds of invulnerability and stun nearby zombies for 3 seconds. In co-op, you keep Quick Revive and its faster revives. |
 
 ### Dying Wish
 
-A lethal hit consumes the charge and leaves you standing at 1 HP. A blue vignette and electrical sound mark the start of five seconds of protection. Nearby regular zombies in sight are stunned for three seconds without taking damage from the pulse. Health returns at the end of the window.
+With Quick Revive equipped, buy Dying Wish for **3,000 points**. Each player can buy up to **three charges per match**, one at a time. The glow around the Quick Revive icon shows when a charge is ready.
 
-Co-op players keep base Quick Revive. Solo players spend the base perk too. Solo Quick Revive still has three purchases, and the machine stays available for the third upgrade purchase. Each new purchase restores the upgrade glow after the animation.
+A lethal hit automatically spends your charge. A blue vignette and sound cue signal the start of your 5 seconds of protection. You can keep moving and shooting at 1 HP, then return to full health. An electrical pulse stuns nearby regular zombies in your line of sight for 3 seconds without dealing damage.
+
+- **Solo** — You use up both Dying Wish and Quick Revive. Buy Quick Revive again before buying another charge. After your third Quick Revive purchase, the machine leaves when you upgrade that last use or lose it, even if you bought fewer than three Dying Wish charges.
+- **Co-op** — Only your Dying Wish charge is spent. You keep Quick Revive, so you can still revive teammates faster and buy another charge directly. The protection applies only to you. Each teammate has a separate three-purchase limit.
 
 ## Classic Mystery Boxes
 
