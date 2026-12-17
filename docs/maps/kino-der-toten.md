@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Kino der Toten
+title: Kino der Toten - Lunar Lander
 description: The four side rooms, team perk reward and lunar lander escape.
 permalink: /maps/kino-der-toten/
 ---
 
-## Lunar lander walkthrough
+## Walkthrough
 
 1. **Power and link.** Turn on the power and link the stage teleporter to the lobby pad. You can start on any round. Re-link when needed.
 2. **Search the side rooms.** After 30 seconds in Pack-a-Punch, you get 10 seconds to search. Look directly at the item up close and press Use. Each pickup has four possible locations. Its location stays the same if you miss it.

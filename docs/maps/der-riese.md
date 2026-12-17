@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Der Riese
+title: Der Riese - Eclipse and Diary
 description: Fly Trap, clock outage, breaker sequence, diary and teleporter finale.
 permalink: /maps/der-riese/
 ---
 
-## Eclipse and diary walkthrough
+## Walkthrough
 
 1. **Complete the Fly Trap.** Shoot the control panel beyond the fence with a Pack-a-Punched weapon. Find and shoot both teddy bears and the monkey to finish hide-and-seek.
 2. **Shoot the clock.** Use the Wunderwaffe DG-2 or its upgraded version on the clock above the starting area. The lights go out and perk machines and Pack-a-Punch lock. Buy what you need before taking the shot.

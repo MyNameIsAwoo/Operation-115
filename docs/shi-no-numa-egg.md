@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Shi No Numa Quest
+title: Shi No Numa - Charged Diary
 description: Quest guide based on the current source comments and R1–R211 test log.
 permalink: /shi-no-numa-egg/
 ---

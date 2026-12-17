@@ -21,11 +21,9 @@ R367 adds a lunar lander escape to Kino and expands the Der Riese Fly Trap quest
 <div class="cards">
   <a class="card" href="{{ '/perks/' | relative_url }}"><h3>Perk Upgrades 2.0</h3><p>Rebuy owned perks for a tier-two effect. The documented effects vary by perk.</p></a>
   <a class="card" href="{{ '/weapons/' | relative_url }}"><h3>Weapons &amp; PaP</h3><p>WaW imports, map-specific pools, custom Pack-a-Punch names and effects.</p></a>
-  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten quest</h3><p>Search the side rooms and prepare the lander.</p></a>
-  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese quest</h3><p>Read the breaker lamps and restore power.</p></a>
-  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten quest</h3><p>Search the side rooms and prepare the lander.</p></a>
-  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese quest</h3><p>Read the breaker lamps and restore power.</p></a>
-  <a class="card" href="{{ '/shi-no-numa-egg/' | relative_url }}"><h3>Shi No Numa quest</h3><p>A multi-stage diary, cog, meteor, soul-tube, and horde quest.</p></a>
+  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten - Lunar Lander</h3><p>Search the side rooms and prepare the lander.</p></a>
+  <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese - Eclipse and Diary</h3><p>Read the breaker lamps and restore power.</p></a>
+  <a class="card" href="{{ '/shi-no-numa-egg/' | relative_url }}"><h3>Shi No Numa - Charged Diary</h3><p>A multi-stage diary, cog, meteor, soul-tube, and horde quest.</p></a>
   <a class="card" href="{{ '/roadmap/' | relative_url }}"><h3>What’s next</h3><p>Current work, pending tests, and longer-term plans.</p></a>
 </div>
 

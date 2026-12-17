@@ -21,8 +21,10 @@ On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the
 
 ## Quest walkthroughs
 
+Expand a quest to see the full walkthrough, including spoilers.
+
 <details>
-<summary><strong>Kino der Toten · Lunar lander</strong> · Spoilers</summary>
+<summary><strong>Kino der Toten - Lunar Lander</strong></summary>
 
 1. **Power and link.** Turn on the power and link the stage teleporter to the lobby pad. You can start on any round. Re-link when needed.
 2. **Search the side rooms.** After 30 seconds in Pack-a-Punch, you get 10 seconds to search. Look directly at the item up close and press Use. Each pickup has four possible locations. Its location stays the same if you miss it.
@@ -43,7 +45,7 @@ On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the
 </details>
 
 <details>
-<summary><strong>Der Riese · Eclipse and diary</strong> · Spoilers</summary>
+<summary><strong>Der Riese - Eclipse and Diary</strong></summary>
 
 1. **Complete the Fly Trap.** Shoot the control panel beyond the fence with a Pack-a-Punched weapon. Find and shoot both teddy bears and the monkey to finish hide-and-seek.
 2. **Shoot the clock.** Use the Wunderwaffe DG-2 or its upgraded version on the clock above the starting area. The lights go out and perk machines and Pack-a-Punch lock. Buy what you need before taking the shot.
@@ -54,7 +56,7 @@ On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the
 </details>
 
 <details>
-<summary><strong>Shi No Numa · Charged diary</strong> · Spoilers</summary>
+<summary><strong>Shi No Numa - Charged Diary</strong></summary>
 
 1. Find Richtofen’s diary and tune the spawn radios in the indicated order. Shoot the four active hut radios in sequence with Pack-a-Punched bullets.
 2. Activate the panel and console, then strike the radio tower with the Wunderwaffe.
