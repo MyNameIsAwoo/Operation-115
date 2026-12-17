@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Shi No Numa - All According to Plan
+title: Shi No Numa - Dear Diary...
 description: Quest guide based on the current source comments and R1–R211 test log.
 permalink: /shi-no-numa-egg/
 ---

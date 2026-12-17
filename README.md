@@ -56,7 +56,7 @@ Expand a quest to see the full walkthrough, including spoilers.
 </details>
 
 <details>
-<summary><strong>Shi No Numa - All According to Plan</strong></summary>
+<summary><strong>Shi No Numa - Dear Diary...</strong></summary>
 
 1. Find Richtofen’s diary and hold Use to pick it up.
 2. Tune the spawn-room radios in the order indicated by the cues.
