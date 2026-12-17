@@ -134,11 +134,11 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 | M2 Flamethrower | F1W Nitrogen Cooled | Shoots blue flames that linger on the ground. Increased damage and fuel capacity. |
 | PTRS-41 | The Penetrator | Increased damage and magazine capacity. |
 | Sawed-off shotgun | The Snuff Box | Fires both barrels at once for much higher damage at close range. |
-| Trench Gun | Gut Shot | Increased pellet damage and shell capacity. |
+| Trench Gun | Gut Shot | Deals 3× damage to the lower torso. Increased pellet damage and shell capacity. |
 | Double-barreled shotgun | 24 Bore Long Range | Increased pellet damage. |
 | Panzerschreck | Longinus | Increased direct-hit damage and reserve ammo. |
 | BAR | The Widow Maker | Increased damage and magazine capacity. Heavier recoil when crouched. |
-| Bipod BAR | The Widow’s Nest | Increased damage. Heavier recoil when standing. |
+| Bipod BAR | The Widow’s Nest | Increased damage and heavier standing recoil. Stay still while crouched or prone for 1 second to deal an extra 25% damage until you move or stand up. |
 | Kar98k | Armageddon | Increased damage and magazine capacity. |
 | Scoped Kar98k | Eye of Armageddon | Increased damage and magazine capacity. |
 | Thompson | Gibs-o-matic | Increased damage and magazine capacity. |
