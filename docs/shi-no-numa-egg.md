@@ -7,7 +7,7 @@ permalink: /shi-no-numa-egg/
 
 <div class="callout">This walkthrough contains spoilers for the full quest. You can complete it without playing any other map first.</div>
 
-1. **Find and read Richtofen’s diary.** Start the custom quest by holding Use on the diary in its current hiding place. Carrying it begins the radio sequence.
+1. **Find and read Richtofen’s diary.** Start the custom quest by holding Use on the diary in its current hiding place. Carrying it begins the radio sequence. (hint: you need a pap bullet weapon for most of these steps)
 2. **Tune the spawn-room radios in order.** Follow the cue for the active radio. The required order changes for a new sequence.
 3. **Tune the four hidden hut radios.** Only one hut radio is active at a time. Shoot the active radio with Pack-a-Punched bullets; R194 expands the hit radius to 20 units.
 4. **Activate the panel and console.** Continue when the radio sequence is complete and the console changes state.
