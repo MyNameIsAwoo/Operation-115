@@ -9,7 +9,7 @@ permalink: /
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
   <p>Operation 115 is HOWL’s fan-made mod project for the native PS5 release of <em>Call of Duty: Black Ops</em> Zombies. It combines perk upgrades, weapon-pool changes, visual options, and quests on Kino der Toten, Der Riese and Shi No Numa.</p>
-  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R367 · Lunar Lander</span></div>
+  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R367 · Lights, Camera, Liftoff</span></div>
 </section>
 
 **[Download R367](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r367/Operation-115-R367.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
@@ -21,7 +21,7 @@ R367 adds a lunar lander escape to Kino and expands the Der Riese Fly Trap quest
 <div class="cards">
   <a class="card" href="{{ '/perks/' | relative_url }}"><h3>Perk Upgrades 2.0</h3><p>Rebuy owned perks for a tier-two effect. The documented effects vary by perk.</p></a>
   <a class="card" href="{{ '/weapons/' | relative_url }}"><h3>Weapons &amp; PaP</h3><p>WaW imports, map-specific pools, custom Pack-a-Punch names and effects.</p></a>
-  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten - Lunar Lander</h3><p>Search the side rooms and prepare the lander.</p></a>
+  <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten - Lights, Camera, Liftoff</h3><p>Search the side rooms and prepare the lander.</p></a>
   <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese - Eclipse and Diary</h3><p>Read the breaker lamps and restore power.</p></a>
   <a class="card" href="{{ '/shi-no-numa-egg/' | relative_url }}"><h3>Shi No Numa - Charged Diary</h3><p>A multi-stage diary, cog, meteor, soul-tube, and horde quest.</p></a>
   <a class="card" href="{{ '/roadmap/' | relative_url }}"><h3>What’s next</h3><p>Current work, pending tests, and longer-term plans.</p></a>

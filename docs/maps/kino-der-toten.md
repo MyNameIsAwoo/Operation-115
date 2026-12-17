@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Kino der Toten - Lunar Lander
+title: Kino der Toten - Lights, Camera, Liftoff
 description: The four side rooms, team perk reward and lunar lander escape.
 permalink: /maps/kino-der-toten/
 ---
