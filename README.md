@@ -72,7 +72,7 @@ Buy an owned perk again to upgrade it for twice its normal price, except for Qui
 
 | Perk | Base benefit | Upgrade |
 | --- | --- | --- |
-| Juggernog | More health | Regeneration starts after 1 second, or 3 seconds on a red screen. Each tick restores 15% of maximum health. |
+| Juggernog | More health | Regeneration starts after 1 second, or 3 seconds on a red screen. Each tick restores 15% of maximum health. (similar to OG Juggernog from WaW)|
 | Speed Cola | Faster reloads | Faster weapon swaps, board repairs and Mystery Box spins. |
 | Double Tap | Higher fire rate | Eligible bullet hits deal 2× damage. Shotgun pellets deal 1.5×. The upgrade adds no extra shot or firing sound. |
 | Stamin-Up | Better sprint endurance | Faster walking and crouching. Aim-down-sights movement matches upgraded walking speed. Keep moving through reloads and grenade throws. Aiming suppresses movement bob. Sprint remains limited. |
