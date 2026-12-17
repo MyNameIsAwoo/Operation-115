@@ -1,6 +1,6 @@
 # Operation 115 R367
 
-Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with three independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. Max Ammo now tops off loaded magazines, you can adjust your field of view, and split-screen returns to full screen when a player bleeds out.
+Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with three independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.
 
 Play the quests on Kino der Toten, Der Riese, and Shi No Numa in any order. This release also fixes a PhD Flopper 2.0 crash with Mustang & Sally.
 
