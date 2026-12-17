@@ -152,7 +152,6 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 | M1911 | Mustang & Sally | Dual pistols that fire explosive rounds. |
 | Ray Gun | Porter’s X2 Ray Gun | Increased magazine capacity and reserve ammo. |
 | Wunderwaffe DG-2 | Wunderwaffe DG-3 JZ | Increased magazine capacity and reserve ammo. |
-| Thundergun | Zeus Cannon | Increased magazine capacity and reserve ammo. |
 
 ## Video and display
 
