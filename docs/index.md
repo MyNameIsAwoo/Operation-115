@@ -9,12 +9,12 @@ permalink: /
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
   <p>HOWL’s Operation 115 mod overhauls Zombies on the native PS5 version of <em>Call of Duty: Black Ops</em> with three independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.</p>
-  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R367 · Lights, Camera, Liftoff!</span></div>
+  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R372 · Kino fixes</span></div>
 </section>
 
-**[Download R367](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r367/Operation-115-R367.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+**[Download R372](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r372/Operation-115-R372.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
 
-R367 adds a new quest to Kino der Toten and expands the Der Riese quest. It also fixes a PhD 2.0 crash with explosive weapons.
+R372 restores Kino’s progress bars, adds a sound when you pick up quest items, and gives grenades and loose objects a solid floor in the hallway zombie spawn room.
 
 ## What’s in the project
 

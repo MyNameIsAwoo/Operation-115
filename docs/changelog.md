@@ -5,6 +5,10 @@ description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
+## R372 · Kino fixes
+
+R372 restores Kino’s progress bars, adds a sound when you pick up quest items, and gives grenades and loose objects a solid floor in the hallway zombie spawn room. The launch signal text has been removed.
+
 ## R367 · Lights, Camera, Liftoff!
 
 R367 adds a new quest to Kino der Toten and expands the Der Riese quest. Stamin-Up 2.0 suppresses bob while aiming. PhD 2.0 retains its projectile radius boost and fixes the invalid memory read on explosive impacts.

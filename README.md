@@ -1,21 +1,21 @@
-# Operation 115 R367
+# Operation 115 R372
 
 Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with three independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.
 
-Play the quests on Kino der Toten, Der Riese, and Shi No Numa in any order. This release also fixes a PhD Flopper 2.0 crash with Mustang & Sally.
+Play the quests on Kino der Toten, Der Riese, and Shi No Numa in any order. R372 restores Kino’s progress bars, adds a sound when you pick up quest items, and gives grenades and loose objects a solid floor in the hallway zombie spawn room.
 
-## Install R367
+## Install R372
 
-[Download the R367 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r367/Operation-115-R367.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
+[Download the R372 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r372/Operation-115-R372.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
 
-You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. If you already have R277, restore it with its own installer first or start with a clean copy. Keep a separate copy of your original game and saves.
+You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. If you have an earlier mod build, restore it with its own installer first or start with a clean copy. Keep a separate copy of your original game and saves.
 
 1. Extract the installer ZIP outside the game folder. Install 64-bit Python 3.12 if needed. No extra Python packages are required.
 2. Run **Check.cmd**. At the prompt, drag in the folder containing `eboot.bin`, `ampr_emu.index`, `sce_sys` and `zone`, then press Enter.
 3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 28 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
 4. Wait for **Verified 28 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
 
-To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r367-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
+To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r372-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
 
 On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the extracted installer, then substitute `install` or `restore` for `check`. The installer works offline. It contains binary differences and requires the original files. The GitHub source ZIP lacks the release data.
 
@@ -36,7 +36,7 @@ Expand a quest to see the full walkthrough, including spoilers.
    | Interrogation room | Pick up the helmet. |
    | Pentagon | Use the model rocket and listen for the launch. No jumping is required. |
 
-3. **Complete one objective per round.** The order is random. Unfinished rooms get priority. Co-op riders land separately, so call out what you find. The first success counts for everyone. A miss lets you retry after cooldown in the same round. A switch sound marks the next unlock. You can still use Pack-a-Punch between objectives. If there are more riders than unfinished rooms, some riders will visit completed rooms.
+3. **Complete one objective per round.** The order is random. Unfinished rooms get priority. Co-op riders land separately, so call out what you find. The first success counts for everyone. A miss lets you retry after cooldown in the same round. A pickup sound confirms the item. A switch sound marks the next unlock. You can still use Pack-a-Punch between objectives. If there are more riders than unfinished rooms, some riders will visit completed rooms.
 4. **Collect the reward.** When the group returns to the lobby after the fourth objective, every living, standing player gets all eight base perks once, including teammates who stayed behind. Existing upgrades stay active. Other 2.0 upgrades still cost points. The reward does not prevent perk loss on a down.
 5. **Choose when to leave.** From the next round onward, have Richtofen activate the teleporter with the team on the pad. Bring a loaded Thundergun or Zeus Cannon. After Pack-a-Punch, shoot the white boarded door at the end of the hallway before the return trip. Watch the barricade behind you.
 6. **Prepare the lander.** Insert the fuse into the cabinet beside the fallen projector. The hatch opens and the screen rises. Place the helmet at the suit station, release Use, then have Richtofen hold Use for three seconds to suit up. Hold Use for three seconds at the center of the lander to install the module. Damage interrupts timed actions.
@@ -163,6 +163,6 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 
 ## Build notes
 
-This release matches the R367 development setup. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
+Offline tests verified installation and restoration of all 28 files. The Kino changes still need a console playtest. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
 
 The offline solo Kino test shortcuts remain enabled. Looking straight up while holding Use can start a test trip. Looking straight down while holding melee can grant or refill the Thundergun. Avoid those holds during normal quest runs.

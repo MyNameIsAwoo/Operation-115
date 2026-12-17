@@ -74,10 +74,10 @@
   {
     "path": "zone/common/zombie_theater_patch.ff",
     "before": "4c116c295c1c12b24067400fad8ecab4b1da9c5c28adb88c9049126e104cc3df",
-    "after": "ff7230948939be701994480410e04a0d64e9c9f7ca25ba9e8801aafaf69f88ef",
-    "size": 8540736,
+    "after": "7ab2b47295d850cf5cffbe607205ce7e45e59258b60a19df0d17ae205d1e8a6a",
+    "size": 8540896,
     "delta": "09.o115",
-    "checksum": "9181175ca625193645b52afd485fb292313640e55661aa4f574f7c7b9dc1dea6"
+    "checksum": "8aec602473096225da5bd8c3e70c8e931fe67d45da3f380dbe76bc5c2c7048f0"
   },
   {
     "path": "zone/common/zombie_cod5_prototype.ff",
@@ -210,17 +210,17 @@
   {
     "path": "zone/common/zombie_theater.ff",
     "before": "e09e32ae3b9d4f624c8d0f8da3f27568c8d8825fec627fe7635dafa2ea310058",
-    "after": "862708aeee0036dabcf4fbc044b35cc75ba3224e24c82bf15babcf57e4e26902",
-    "size": 65110688,
+    "after": "7fa040bd913c02c6c123294dd89787602b1d763d41f92ef279ea9162d873dfd7",
+    "size": 65110720,
     "delta": "26.o115",
-    "checksum": "ef98ba0a99ab1fb24db370e62f70c49b9390265a5ba557acf64eb34c56bf5ee6"
+    "checksum": "99a01ed1f450422de49e6a89dfc76f35b1b964bd649c2b8b83edadbb0d7f0b02"
   },
   {
     "path": "ampr_emu.index",
     "before": "f899918aa1805f84a54a737f582e143219a4c09ac887615208abe098cb7ab57b",
-    "after": "3806c42d7bd25930515604f1b61506443a4073463da1181d1e1efe4a99cda347",
+    "after": "7c91148d01973228c0cfbea4074939ac114504a8a5beebd5c5804d9d611e2f34",
     "size": 137520,
     "delta": "27.o115",
-    "checksum": "a9009e9bc996328e00b7ad0769e3b570ebcbdda2b539500abd1e9e5a7d7ed065"
+    "checksum": "85bd409a869c22cfde86144c8d8f999c5a3d04e16f0fda1bdbe1f998f0ff3cf3"
   }
 ]

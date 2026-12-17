@@ -15,4 +15,4 @@ permalink: /maps/shi-no-numa/
 
 The current step-by-step guide is on the [Shi No Numa quest page]({{ '/shi-no-numa-egg/' | relative_url }}).
 
-[See the R367 Mystery Box and Pack-a-Punch roster]({{ "/weapons/" | relative_url }}).
+[See the R372 Mystery Box and Pack-a-Punch roster]({{ "/weapons/" | relative_url }}).
