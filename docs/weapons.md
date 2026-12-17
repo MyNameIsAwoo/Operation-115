@@ -18,25 +18,43 @@ The four World at War maps use distinct pools in solo and co-op. Counts include 
 
 ## Pack-a-Punch armory
 
-The imported weapons have revised first-person poses, reloads, firing audio and engraved silver finishes. The M2 has a fuel display. The Snuff Box fires both barrels together without the Dragon’s Breath effect.
+The imported weapons have revised first-person poses, reloads, firing audio and engraved silver finishes. The M2 has a fuel display.
 
-| Base | Upgrade | Base | Upgrade |
-| --- | --- | --- | --- |
-| Type 99 LMG | The 115th Ronin | DP-28 | Record Breaker |
-| Walther P38 | Double Agent | Nambu Type 14 | Blood Moon |
-| SVT-40 | SVT-LANA | M1A1 Bazooka | The Manhattan Project |
-| Arisaka | The Eviscerator | Tokarev TT-30 | Red Star |
-| Sten | Station X | PPSh-41 | The Reaper |
-| Mosin-Nagant | Kremlin Kiss | Scoped Mosin-Nagant | Kremlin Sentry |
-| Browning M1919 | B115 Accelerator | MG42 | Barracuda FU-A11 |
-| M2 Flamethrower | F1W Nitrogen Cooled | PTRS-41 | The Penetrator |
-| Sawed-off shotgun | The Snuff Box | Trench Gun | Gut Shot |
-| Double-barreled shotgun | 24 Bore Long Range | Panzerschreck | Longinus |
-| BAR | The Widow Maker | Bipod BAR | The Widow’s Nest |
-| Kar98k | Armageddon | Scoped Kar98k | Eye of Armageddon |
-| Thompson | Gibs-o-matic | M1A1 Carbine | Widdershins RC-1 |
-| Type 100 | 1001 Samurais | M1 Garand | M1000 |
-| FG42 | 420 Impeller | Gewehr 43 | G115 Compressor |
-| STG-44 | Spatz-447 + | MP40 | The Afterburner |
-| M1911 | Mustang & Sally | Ray Gun | Porter’s X2 Ray Gun |
-| Wunderwaffe DG-2 | Wunderwaffe DG-3 JZ | Thundergun | Zeus Cannon |
+| Base | Upgrade | Upgrade Effect |
+| --- | --- | --- |
+| Type 99 LMG | The 115th Ronin | Doubles damage and increases the magazine from 30 to 60 rounds. |
+| DP-28 | Record Breaker | 115-round pan magazine and double damage. |
+| Walther P38 | Double Agent | Two-round bursts and a 38-round magazine. |
+| Nambu Type 14 | Blood Moon | 14-round magazine and a higher headshot multiplier. |
+| SVT-40 | SVT-LANA | Switches to full auto with a 40-round magazine. |
+| M1A1 Bazooka | The Manhattan Project | Holds 3 rockets and increases the blast radius by 20%. |
+| Arisaka | The Eviscerator | Doubles damage per shot. |
+| Tokarev TT-30 | Red Star | Doubles damage and increases the magazine from 8 to 16 rounds. |
+| Sten | Station X | Doubles damage and increases the magazine from 32 to 64 rounds. |
+| PPSh-41 | The Reaper | 115-round drum and double damage. |
+| Mosin-Nagant | Kremlin Kiss | Fires three-round bursts from a 9-round magazine. |
+| Scoped Mosin-Nagant | Kremlin Sentry | Keeps bolt-action fire with greater penetration and a 10-round magazine. |
+| Browning M1919 | B115 Accelerator | Doubles damage and belt capacity to 250 rounds. |
+| MG42 | Barracuda FU-A11 | Doubles damage and increases reserve ammo from 500 to 750 rounds. |
+| M2 Flamethrower | F1W Nitrogen Cooled | Doubles damage and increases fuel capacity from 300 to 450. |
+| PTRS-41 | The Penetrator | 50% more damage and an 8-round magazine. |
+| Sawed-off shotgun | The Snuff Box | Fires both barrels at once without incendiary rounds. |
+| Trench Gun | Gut Shot | Doubles damage per pellet. |
+| Double-barreled shotgun | 24 Bore Long Range | Holds 10 shells and increases damage per pellet. |
+| Panzerschreck | Longinus | Doubles direct-hit damage and carries 12 rockets in reserve. |
+| BAR | The Widow Maker | Doubles damage and triples magazine capacity to 60 rounds. Recoil is heavier when crouched. |
+| Bipod BAR | The Widow’s Nest | Doubles damage. Recoil is heavier when standing. |
+| Kar98k | Armageddon | Doubles damage and holds 8 rounds. |
+| Scoped Kar98k | Eye of Armageddon | Doubles damage and holds 10 rounds. |
+| Thompson | Gibs-o-matic | 40-round magazine and higher damage. |
+| M1A1 Carbine | Widdershins RC-1 | Switches to full auto with higher damage. |
+| Type 100 | 1001 Samurais | Doubles damage and increases the magazine from 30 to 60 rounds. |
+| M1 Garand | M1000 | Doubles damage per shot. |
+| FG42 | 420 Impeller | 64-round magazine and higher damage. |
+| Gewehr 43 | G115 Compressor | 12-round magazine and higher damage. |
+| STG-44 | Spatz-447 + | 60-round magazine and 50% more damage. |
+| MP40 | The Afterburner | Doubles damage and increases the magazine from 32 to 64 rounds. |
+| M1911 | Mustang & Sally | Dual pistols that fire explosive rounds. |
+| Ray Gun | Porter’s X2 Ray Gun | Holds 40 shots with 200 in reserve. |
+| Wunderwaffe DG-2 | Wunderwaffe DG-3 JZ | Holds 6 shots with 30 in reserve. |
+| Thundergun | Zeus Cannon | Holds 4 blasts with 24 in reserve. |

@@ -8,7 +8,7 @@ permalink: /
 <section class="hero">
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
-  <p>Operation 115 is HOWL’s fan-made mod project for the native PS5 release of <em>Call of Duty: Black Ops</em> Zombies. It combines perk upgrades, weapon-pool changes, visual options, and quests on Kino der Toten, Der Riese and Shi No Numa.</p>
+  <p>HOWL’s Operation 115 mod overhauls Zombies on the native PS5 version of <em>Call of Duty: Black Ops</em> with three independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. Max Ammo now tops off loaded magazines, you can adjust your field of view, and split-screen returns to full screen when a player bleeds out.</p>
   <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R367 · Lights, Camera, Liftoff!</span></div>
 </section>
 
