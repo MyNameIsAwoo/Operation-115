@@ -14,7 +14,7 @@ permalink: /maps/
   <a class="card" href="{{ '/maps/five/' | relative_url }}"><h3>Five</h3><p>Shared perk upgrades and map-specific asset work.</p></a>
   <a class="card" href="{{ '/maps/ascension/' | relative_url }}"><h3>Ascension - Casimir Mechanism</h3><p>Solo and co-op walkthrough (spoilers).</p></a>
   <a class="card" href="{{ '/maps/call-of-the-dead/' | relative_url }}"><h3>Call of the Dead</h3><p>Shared perk upgrades.</p></a>
-  <a class="card" href="{{ '/maps/shangri-la/' | relative_url }}"><h3>Shangri-La</h3><p>Shared perk upgrades.</p></a>
+  <a class="card" href="{{ '/maps/shangri-la/' | relative_url }}"><h3>Shangri-La</h3><p>Solo quest changes and an optional teleporter ending.</p></a>
   <a class="card" href="{{ '/maps/moon/' | relative_url }}"><h3>Moon</h3><p>Shared upgrades and Loose Change.</p></a>
   <a class="card" href="{{ '/maps/dead-ops-arcade/' | relative_url }}"><h3>Dead Ops Arcade</h3><p>No map-specific changes are documented in the current log.</p></a>
 </div>

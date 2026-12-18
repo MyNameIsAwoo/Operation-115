@@ -1,11 +1,13 @@
 ---
 layout: default
 title: Playtest checklist
-description: R382 console checks.
+description: R398 console checks.
 permalink: /roadmap/
 ---
 
 ## Next playtests
+
+- Check Shangri-La’s paired lightning strikes and finish the quest with two, three and four players.
 
 - Finish Call of the Dead solo and in co-op. Check the Wunderwaffe drop, missing perks, 2.0 upgrades and a teammate waiting for a revive.
 - Check Ascension character assignments in solo, split-screen and online games, including after respawns.

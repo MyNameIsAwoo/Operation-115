@@ -5,6 +5,16 @@ description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
+## R398 · Shangri-La
+
+R398 makes Shangri-La’s Easter egg playable solo and adds an optional teleporter ending for solo and co-op. Ascension and Shangri-La now use the game’s interaction prompts.
+
+Each player presses a different eclipse button. In solo, press one button, clear the tiles on the first side you step on, and use the waterfall lever without waiting on the grate. The dropped dynamite stays at the landing spot until you collect it or the step resets. In co-op, match both sides of the tiles and have everyone except the lever operator stand on the grate.
+
+After collecting the Focusing Stone, you can keep playing or end the match at the spawn pad. Gather everyone on the pad. Hold Use for half a second, then fire the Baby Gun within one second of the sparks. Either version works. The first bolt hits the center, then pairs of bolts strike around the rim until Game Over.
+
+The solo quest and teleporter were playtested on PS5. Co-op and the final paired lightning pattern still need console testing. This release excludes development shortcuts and the experimental Grand Scheme menu.
+
 ## R382 · Call of the Dead
 
 Complete the Call of the Dead Easter egg in solo or co-op to give every player all eight base perks. You keep your 2.0 upgrades, and the Wunderwaffe still drops. Downed players receive missing perks when they return to play. The free Quick Revive doesn’t use up a solo purchase.

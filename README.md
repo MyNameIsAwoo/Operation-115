@@ -1,25 +1,34 @@
-# Operation 115 R382
+# Operation 115 R398
 
-Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with four independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.
+Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with five independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.
 
-Play the quests on Ascension, Kino der Toten, Der Riese, and Shi No Numa in any order. R382 adds a team reward for completing Call of the Dead in solo or co-op. On Ascension, solo players always play as Richtofen. In split-screen and online co-op, one random player gets Richtofen and the others each get a different character. Everyone keeps their character through respawns.
+Play the quests on Shangri-La, Ascension, Kino der Toten, Der Riese, and Shi No Numa in any order. R398 makes Shangri-La’s Easter egg playable solo and adds an optional teleporter ending for solo and co-op. Ascension and Shangri-La now use the game’s interaction prompts. On Ascension, solo players always play as Richtofen. In split-screen and online co-op, one random player gets Richtofen and the others each get a different character. Everyone keeps their character through respawns.
 
-## Install R382
+## Install R398
 
-[Download the R382 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r382/Operation-115-R382.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
+[Download the R398 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r398/Operation-115-R398.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
 
 You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. If you have an earlier mod build, restore it with its own installer first or start with a clean copy. Keep a separate copy of your original game and saves.
 
 1. Extract the installer ZIP outside the game folder. Install 64-bit Python 3.12 if needed. No extra Python packages are required.
 2. Run **Check.cmd**. At the prompt, drag in the folder containing `eboot.bin`, `ampr_emu.index`, `sce_sys` and `zone`, then press Enter.
-3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 29 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
-4. Wait for **Verified 29 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
+3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 30 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
+4. Wait for **Verified 30 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
 
-To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r382-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
+To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r398-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
 
 On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the extracted installer, then substitute `install` or `restore` for `check`. The installer works offline. It contains binary differences and requires the original files. The GitHub source ZIP lacks the release data.
 
 ## Quest walkthroughs
+
+<details>
+<summary><strong>Shangri-La (spoilers)</strong></summary>
+
+Each player presses a different eclipse button. In solo, press one button, clear the tiles on the first side you step on, and use the waterfall lever without waiting on the grate. The dropped dynamite stays at the landing spot until you collect it or the step resets. In co-op, match both sides of the tiles and have everyone except the lever operator stand on the grate.
+
+After collecting the Focusing Stone, you can keep playing or end the match at the spawn pad. Gather everyone on the pad. Hold Use for half a second, then fire the Baby Gun within one second of the sparks. Either version works. The first bolt hits the center, then pairs of bolts strike around the rim until Game Over.
+
+</details>
 
 Expand a quest to see the full walkthrough, including spoilers.
 
@@ -184,6 +193,6 @@ Complete the Call of the Dead Easter egg in solo or co-op to give every player a
 
 ## Build notes
 
-Offline tests verified installation and restoration of all 29 files. The Call of the Dead reward still needs solo and co-op console testing. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
+Offline tests verified installation and restoration of all 30 files. The Call of the Dead reward still needs solo and co-op console testing. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
 
-The Kino and Ascension test shortcuts remain disabled. Quest progression, weapons and points follow normal gameplay.
+Kino, Ascension and Shangri-La have no test shortcuts. Quest progression, weapons and points follow normal gameplay.
