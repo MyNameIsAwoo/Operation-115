@@ -118,7 +118,7 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 | 5 | **Spell LUNA** | Start with the lander at the **Centrifuge**. Call it from each destination below. Buying a ride resets the sequence. Solo letters register on landing. In co-op, keep one player aboard while another calls.<br><br>**L** — Storage<br>**U** — Centrifuge<br>**N** — Catwalk<br>**A** — Storage |
 | 6 | **Free Gersh** | Throw a Gersh Device at the glowing spot beside the Storage lander. Fire both upgraded weapons into the black hole before it closes. In co-op, detonate Matryoshka Dolls at the same spot. |
 | — | **Reward** | All eight base perks replace the 90-second Death Machine. Upgrades stay active. Downed players get missing perks on return. |
-| — | **Escape** | **Optional.** After Samantha screams, gather all living players at the purple portal where Gersh rose. One player holds Use for **2 seconds**. The Siberia escape ends the match without loading Call of the Dead. |
+| — | **Escape** | **Optional.** After Samantha screams, gather all living players at the purple portal where Gersh rose. One player holds Use for **2 seconds**. Escaping to Siberia ends the match. |
 
 </details>
 
