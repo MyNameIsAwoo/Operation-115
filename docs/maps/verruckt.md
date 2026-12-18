@@ -12,4 +12,4 @@ permalink: /maps/verruckt/
 - Red-eye effects were iterated after the first version looked like a single red orb.
 - WaW weapon imports, PaP material work, and custom box-pool parity.
 
-[See the R374 Mystery Box and Pack-a-Punch roster]({{ "/weapons/" | relative_url }}).
+[See the R381 Mystery Box and Pack-a-Punch roster]({{ "/weapons/" | relative_url }}).

@@ -12,7 +12,7 @@ import zlib
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
-BACKUP = ".operation115-r374-backup"
+BACKUP = ".operation115-r381-backup"
 
 
 def digest(data):
@@ -96,7 +96,7 @@ def run(root, mode):
         states.append(inspect(root, e))
     stock = all(h == e["before"] for e, h in zip(entries, states))
     installed = all(h == e["after"] for e, h in zip(entries, states))
-    print("Folder status:", "retail" if stock else "R374" if installed else "mixed")
+    print("Folder status:", "retail" if stock else "R381" if installed else "mixed")
     if mode == "check":
         if not (stock or installed):
             raise ValueError("Mixed folder. Run Restore with the original backup.")
@@ -159,7 +159,7 @@ def run(root, mode):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Operation 115 R374 for PPSA34501 01.008.000")
+    parser = argparse.ArgumentParser(description="Operation 115 R381 for PPSA34501 01.008.000")
     parser.add_argument("mode", choices=["install", "restore", "check"])
     parser.add_argument("folder", nargs="?")
     args = parser.parse_args()

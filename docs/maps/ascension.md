@@ -5,7 +5,9 @@ description: Solo and co-op Easter egg walkthrough. Contains spoilers.
 permalink: /maps/ascension/
 ---
 
-Ascension supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), including Dying Wish and the 100-point reward for going prone at each machine. R374 has no cross-map completion requirement.
+Ascension supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), including Dying Wish and the 100-point reward for going prone at each machine. R381 has no cross-map completion requirement.
+
+Solo players always get Richtofen. In split-screen and online co-op, one random player gets Richtofen. The others get distinct characters, and assignments persist through respawns.
 
 ## Walkthrough
 
@@ -16,4 +18,4 @@ Ascension supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), includin
 5. **Spell LUNA.** Start with the lander at the centrifuge. Call it to **Storage → Centrifuge → Catwalk → Storage** in that order. In solo, each letter counts when the lander touches down. In co-op, one player rides through the letters while another calls the lander from each destination. Buying a ride resets the sequence.
 6. **Free Gersh.** Throw a Gersh Device at the glowing spot near the storage lander. Before the black hole closes, fire the Pack-a-Punched Ray Gun and Pack-a-Punched Thundergun into it. In co-op, also detonate Matryoshka Dolls at the spot. Solo players can keep the Gersh Device in their tactical slot.
 7. **Collect all eight base perks.** Everyone receives missing perks in place of the 90-second Death Machine. Existing 2.0 upgrades stay active. Downed players receive their reward when they return to play.
-8. **Choose when to leave.** After Samantha screams, look for snow drifting from the portal where Gersh rose. You can keep playing as long as you like. To end the match, gather all living players nearby and have one player hold Use for two seconds. The Siberia escape ends the match without loading Call of the Dead.
+8. **Choose when to leave.** After Samantha screams, look for the lowered purple portal where Gersh rose. Approach it to see the travel prompt. You can keep playing as long as you like. To end the match, gather all living players nearby and have one player hold Use for two seconds. The Siberia escape ends the match without loading Call of the Dead.

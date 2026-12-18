@@ -2,10 +2,10 @@
   {
     "path": "zone/common/common_zombie_patch.ff",
     "before": "3cc54439327c2f5e99c2458a763ed7d9cba40def702178389582fa8351bf901b",
-    "after": "0c47665697d6cb5dbb20f788e0494edbd90184ba8da47ffaa5aeed53acbb1896",
-    "size": 6550752,
+    "after": "34463de67ed8cf7771e5665330af81cf12fabde1c536833d49aae37545355767",
+    "size": 6552640,
     "delta": "00.o115",
-    "checksum": "726a4dd28377eb032c997dc84bcfabef4dacc544d5d20c1adbf7880149e546a8"
+    "checksum": "59ef1b57a5f1525e486dbee9d33a26bf5c8a6fb75fd7b16f140b0469b9a95fec"
   },
   {
     "path": "eboot.bin",
@@ -58,10 +58,10 @@
   {
     "path": "zone/common/zombie_cosmodrome_patch.ff",
     "before": "24a79c76bb19407a70423a95ac13f7e44a4329e3526aa76e6f1f66dc2394456a",
-    "after": "91b34994214accdf5689bd64a5e578275c718078f7ce35297cc313cc0dd2c347",
-    "size": 1353376,
+    "after": "49641c0f5bae960c0119e1834f250f31fd2be63ee4db1f83d3f56488fef27a90",
+    "size": 1353728,
     "delta": "07.o115",
-    "checksum": "6522cccd825519700051df60ad4b39bc09ecb722017d34685d020246a375e09d"
+    "checksum": "1de5b7a244cb27eb5cc6a48710059bb25a08bd625610c01a7c42f9d901e48e00"
   },
   {
     "path": "zone/common/zombie_pentagon_patch.ff",
@@ -74,10 +74,10 @@
   {
     "path": "zone/common/zombie_theater_patch.ff",
     "before": "4c116c295c1c12b24067400fad8ecab4b1da9c5c28adb88c9049126e104cc3df",
-    "after": "7ab2b47295d850cf5cffbe607205ce7e45e59258b60a19df0d17ae205d1e8a6a",
+    "after": "0d12b59045f1940c8807e0b084993d64170d482c757aca64d0da93699aa34750",
     "size": 8540896,
     "delta": "09.o115",
-    "checksum": "8aec602473096225da5bd8c3e70c8e931fe67d45da3f380dbe76bc5c2c7048f0"
+    "checksum": "fdd176273790a0560b030917e3598a6f0f916de9e3f55e2ab131585f08ef449f"
   },
   {
     "path": "zone/common/zombie_cod5_prototype.ff",
@@ -226,9 +226,9 @@
   {
     "path": "ampr_emu.index",
     "before": "f899918aa1805f84a54a737f582e143219a4c09ac887615208abe098cb7ab57b",
-    "after": "1a135fb59d992e3272e911199f96f0994407ba996c8c8e78d2bf67ade8e2aa2c",
+    "after": "2e2a79d7ea18b3fe9e9892e9cacea2db071aef160279019da8f9869702fff977",
     "size": 137520,
     "delta": "28.o115",
-    "checksum": "6e4d35a593fe61099e59b14785d4d01ba54185642b1b1d12a1aa9b9e76788fa4"
+    "checksum": "ef33c5e0fbf88a899ab72f00ec163032676bbce511bb855410fb8cacba2c4b05"
   }
 ]

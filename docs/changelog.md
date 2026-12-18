@@ -5,6 +5,10 @@ description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
+## R381 · Ascension crew
+
+Solo players always get Richtofen on Ascension. Split-screen and online teams get one random Richtofen and distinct characters for everyone else. The portal sits lower and displays a travel prompt. Kino and Ascension test shortcuts have been removed.
+
 ## R374 · Ascension
 
 R374 adds solo support to Ascension’s Easter egg, scales the co-op switch puzzle to your team size, and gives the crew a new reward and an optional ending. [Read the walkthrough (spoilers)]({{ "/maps/ascension/" | relative_url }}).

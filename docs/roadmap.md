@@ -1,12 +1,13 @@
 ---
 layout: default
 title: Playtest checklist
-description: R374 console checks.
+description: R381 console checks.
 permalink: /roadmap/
 ---
 
 ## Next playtests
 
+- Check Ascension character assignments in solo, split-screen and online games, including after respawns.
 - Complete Ascension solo and with two, three and four players. Check switch timing, LUNA progress and the final weapon requirements.
 - Verify the perk reward after a revive. Test the portal effects, cancel a hold, then complete the group escape.
 - Throw grenades through Kino’s hallway window and check the floor at the rear openings.
