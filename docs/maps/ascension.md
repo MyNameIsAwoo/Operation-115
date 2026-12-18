@@ -5,7 +5,7 @@ description: Solo and co-op Easter egg walkthrough. Contains spoilers.
 permalink: /maps/ascension/
 ---
 
-Ascension supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), including Dying Wish and the 100-point reward for going prone at each machine. R381 has no cross-map completion requirement.
+Ascension supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), including Dying Wish and the 100-point reward for going prone at each machine. R382 has no cross-map completion requirement.
 
 Solo players always get Richtofen. In split-screen and online co-op, one random player gets Richtofen. The others get distinct characters, and assignments persist through respawns.
 

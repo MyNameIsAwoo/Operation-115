@@ -5,6 +5,10 @@ description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
+## R382 · Call of the Dead
+
+Complete the Call of the Dead Easter egg in solo or co-op to give every player all eight base perks. You keep your 2.0 upgrades, and the Wunderwaffe still drops. Downed players receive missing perks when they return to play. The free Quick Revive doesn’t use up a solo purchase.
+
 ## R381 · Ascension crew
 
 Solo players always get Richtofen on Ascension. Split-screen and online teams get one random Richtofen and distinct characters for everyone else. The portal sits lower and displays a travel prompt. Kino and Ascension test shortcuts have been removed.

@@ -9,12 +9,12 @@ permalink: /
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
   <p>HOWL’s Operation 115 mod overhauls Zombies on the native PS5 version of <em>Call of Duty: Black Ops</em> with four independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.</p>
-  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R381 · Ascension</span></div>
+  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R382 · Call of the Dead</span></div>
 </section>
 
-**[Download R381](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r381/Operation-115-R381.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+**[Download R382](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r382/Operation-115-R382.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
 
-On Ascension, solo players always play as Richtofen. In split-screen and online co-op, one random player gets Richtofen and the others each get a different character. Everyone keeps their character through respawns.
+R382 adds a team reward for completing Call of the Dead in solo or co-op. On Ascension, solo players always play as Richtofen. In split-screen and online co-op, one random player gets Richtofen and the others each get a different character. Everyone keeps their character through respawns.
 
 ## What’s in the project
 

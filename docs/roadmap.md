@@ -1,12 +1,13 @@
 ---
 layout: default
 title: Playtest checklist
-description: R381 console checks.
+description: R382 console checks.
 permalink: /roadmap/
 ---
 
 ## Next playtests
 
+- Finish Call of the Dead solo and in co-op. Check the Wunderwaffe drop, missing perks, 2.0 upgrades and a teammate waiting for a revive.
 - Check Ascension character assignments in solo, split-screen and online games, including after respawns.
 - Complete Ascension solo and with two, three and four players. Check switch timing, LUNA progress and the final weapon requirements.
 - Verify the perk reward after a revive. Test the portal effects, cancel a hold, then complete the group escape.

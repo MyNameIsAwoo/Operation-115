@@ -2,10 +2,10 @@
   {
     "path": "zone/common/common_zombie_patch.ff",
     "before": "3cc54439327c2f5e99c2458a763ed7d9cba40def702178389582fa8351bf901b",
-    "after": "34463de67ed8cf7771e5665330af81cf12fabde1c536833d49aae37545355767",
+    "after": "57325c313af09c52f8697b3703f3d684b768762978e51e97da5dc476b5b38b95",
     "size": 6552640,
     "delta": "00.o115",
-    "checksum": "59ef1b57a5f1525e486dbee9d33a26bf5c8a6fb75fd7b16f140b0469b9a95fec"
+    "checksum": "48c09870e5dc6ad8ded51178c6c2b6ce22b47522470a772350c4021642af30ee"
   },
   {
     "path": "eboot.bin",

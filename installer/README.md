@@ -1,5 +1,5 @@
-# Operation 115 R381 folder patcher
+# Operation 115 R382 folder patcher
 
-[Download the complete ZIP](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r381/Operation-115-R381.zip). The source tree contains the installer and checksum manifest. The release adds the 29 delta files under `data/`.
+[Download the complete ZIP](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r382/Operation-115-R382.zip). The source tree contains the installer and checksum manifest. The release adds the 29 delta files under `data/`.
 
 The installer checks the original files, stages and verifies outputs, and replaces the index last. Restore uses the verified backup beside the game folder. The Shi No Numa map archive matches the console build after decompression and has the same on-disk size.
