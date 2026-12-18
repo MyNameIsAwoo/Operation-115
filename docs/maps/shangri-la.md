@@ -5,7 +5,7 @@ description: Solo and co-op quest changes and the optional teleporter ending.
 permalink: /maps/shangri-la/
 ---
 
-Shangri-La supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), including Dying Wish and the 100-point reward for going prone at each machine. R398 has no cross-map completion requirement.
+Shangri-La supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), including Dying Wish and the 100-point reward for going prone at each machine. R410 has no cross-map completion requirement.
 
 ## Focusing Stone and escape
 

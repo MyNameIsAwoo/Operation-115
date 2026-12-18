@@ -5,6 +5,12 @@ description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
+## R410 · Crew selection and Moon
+
+Solo players get a random character on Shi No Numa, Der Riese, Kino der Toten, Ascension and Shangri-La. Any character can finish those quests solo. On Moon, solo players start as Richtofen with the Golden Rod and Focusing Stone already combined. Moon’s co-op prerequisites are unchanged.
+
+In co-op, Kino der Toten, Shi No Numa and Moon assign Richtofen to one random player. On Kino, that player handles the teleporter, suit and launch. On Shi No Numa, that player collects the charged diary.
+
 ## R398 · Shangri-La
 
 R398 makes Shangri-La’s Easter egg playable solo and adds an optional teleporter ending for solo and co-op. Ascension and Shangri-La now use the game’s interaction prompts.

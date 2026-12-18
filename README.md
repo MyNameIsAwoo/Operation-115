@@ -1,21 +1,21 @@
-# Operation 115 R398
+# Operation 115 R410
 
 Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with five independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.
 
-Play the quests on Shangri-La, Ascension, Kino der Toten, Der Riese, and Shi No Numa in any order. R398 makes Shangri-La’s Easter egg playable solo and adds an optional teleporter ending for solo and co-op. Ascension and Shangri-La now use the game’s interaction prompts. On Ascension, solo players always play as Richtofen. In split-screen and online co-op, one random player gets Richtofen and the others each get a different character. Everyone keeps their character through respawns.
+Solo players get a random character on Shi No Numa, Der Riese, Kino der Toten, Ascension and Shangri-La. Any character can finish those quests solo. On Moon, solo players start as Richtofen with the Golden Rod and Focusing Stone already combined. Moon’s co-op prerequisites are unchanged.
 
-## Install R398
+## Install R410
 
-[Download the R398 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r398/Operation-115-R398.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
+[Download the R410 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r410/Operation-115-R410.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
 
 You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. If you have an earlier mod build, restore it with its own installer first or start with a clean copy. Keep a separate copy of your original game and saves.
 
 1. Extract the installer ZIP outside the game folder. Install 64-bit Python 3.12 if needed. No extra Python packages are required.
 2. Run **Check.cmd**. At the prompt, drag in the folder containing `eboot.bin`, `ampr_emu.index`, `sce_sys` and `zone`, then press Enter.
-3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 30 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
-4. Wait for **Verified 30 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
+3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 31 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
+4. Wait for **Verified 31 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
 
-To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r398-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
+To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r410-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
 
 On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the extracted installer, then substitute `install` or `restore` for `check`. The installer works offline. It contains binary differences and requires the original files. The GitHub source ZIP lacks the release data.
 
@@ -61,9 +61,9 @@ Expand a quest to see the full walkthrough, including spoilers.
 
 3. **Complete one objective per round.** The order is random. Unfinished rooms get priority. Co-op riders land separately, so call out what you find. The first success counts for everyone. A miss lets you retry after cooldown in the same round. A pickup sound confirms the item. A switch sound marks the next unlock. You can still use Pack-a-Punch between objectives. If there are more riders than unfinished rooms, some riders will visit completed rooms.
 4. **Collect the reward.** When the group returns to the lobby after the fourth objective, every living, standing player gets all eight base perks once, including teammates who stayed behind. Existing upgrades stay active. Other 2.0 upgrades still cost points. The reward does not prevent perk loss on a down.
-5. **Choose when to leave.** From the next round onward, have Richtofen activate the teleporter with the team on the pad. Bring a loaded Thundergun or Zeus Cannon. After Pack-a-Punch, shoot the white boarded door at the end of the hallway before the return trip. Watch the barricade behind you.
-6. **Prepare the lander.** Insert the fuse into the cabinet beside the fallen projector. The hatch opens and the screen rises. Place the helmet at the suit station, release Use, then have Richtofen hold Use for three seconds to suit up. Hold Use for three seconds at the center of the lander to install the module. Damage interrupts timed actions.
-7. **Launch.** Gather all living riders on the pad. The suited Richtofen presses Use to launch and end the match.
+5. **Choose when to leave.** From the next round onward, activate the teleporter (Richtofen in co-op) with the team on the pad. Bring a loaded Thundergun or Zeus Cannon. After Pack-a-Punch, shoot the white boarded door at the end of the hallway before the return trip. Watch the barricade behind you.
+6. **Prepare the lander.** Insert the fuse into the cabinet beside the fallen projector. The hatch opens and the screen rises. Place the helmet at the suit station, release Use, then hold Use for three seconds to suit up. In co-op, Richtofen must wear the suit. Hold Use for three seconds at the center of the lander to install the module. Damage interrupts timed actions.
+7. **Launch.** Gather all living riders on the pad. The suited player presses Use to launch and end the match.
 
 </details>
 
@@ -91,7 +91,7 @@ Expand a quest to see the full walkthrough, including spoilers.
 8. Kill hellhounds near the cog to cleanse it. Collect the silver cog and wait for the round to end.
 9. Fit the silver cog to the locker and retrieve the tube.
 10. Shoot the meteor with the Pack-a-Punched Wunderwaffe and collect souls there to charge the tube.
-11. Place the tube and diary on the desk. Activate the desk, then have Richtofen pick up the charged diary to grant everyone all perks.
+11. Place the tube and diary on the desk. Activate the desk, then pick up the charged diary to grant everyone all perks. In co-op, Richtofen must collect it.
 12. Survive the escalating waves of zombies and hellhounds.
 13. Activate the powered teleporter pad to escape.
 
@@ -193,6 +193,6 @@ Complete the Call of the Dead Easter egg in solo or co-op to give every player a
 
 ## Build notes
 
-Offline tests verified installation and restoration of all 30 files. The Call of the Dead reward still needs solo and co-op console testing. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
+Offline tests verified installation and restoration of all 31 files. The Call of the Dead reward still needs solo and co-op console testing. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
 
 Kino, Ascension and Shangri-La have no test shortcuts. Quest progression, weapons and points follow normal gameplay.

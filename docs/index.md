@@ -9,12 +9,12 @@ permalink: /
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
   <p>HOWL’s Operation 115 mod overhauls Zombies on the native PS5 version of <em>Call of Duty: Black Ops</em> with five independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.</p>
-  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R398 · Shangri-La</span></div>
+  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R410 · Shangri-La</span></div>
 </section>
 
-**[Download R398](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r398/Operation-115-R398.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+**[Download R410](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r410/Operation-115-R410.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
 
-R398 makes Shangri-La’s Easter egg playable solo and adds an optional teleporter ending for solo and co-op. Ascension and Shangri-La now use the game’s interaction prompts. On Ascension, solo players always play as Richtofen. In split-screen and online co-op, one random player gets Richtofen and the others each get a different character. Everyone keeps their character through respawns.
+Solo players get a random character on Shi No Numa, Der Riese, Kino der Toten, Ascension and Shangri-La. Any character can finish those quests solo. On Moon, solo players start as Richtofen with the Golden Rod and Focusing Stone already combined. Moon’s co-op prerequisites are unchanged.
 
 ## What’s in the project
 

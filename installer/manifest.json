@@ -2,10 +2,10 @@
   {
     "path": "zone/common/common_zombie_patch.ff",
     "before": "3cc54439327c2f5e99c2458a763ed7d9cba40def702178389582fa8351bf901b",
-    "after": "57325c313af09c52f8697b3703f3d684b768762978e51e97da5dc476b5b38b95",
-    "size": 6552640,
+    "after": "93beb04ab86bb73ef9eb9111fc9da9217623fa53243a2cd307a3fb51901a3f57",
+    "size": 6557728,
     "delta": "00.o115",
-    "checksum": "48c09870e5dc6ad8ded51178c6c2b6ce22b47522470a772350c4021642af30ee"
+    "checksum": "da6869d1b80c6d4faa614dcf5a32dbf142c6eea05a810112773b7043ce38d6af"
   },
   {
     "path": "eboot.bin",
@@ -58,10 +58,10 @@
   {
     "path": "zone/common/zombie_cosmodrome_patch.ff",
     "before": "24a79c76bb19407a70423a95ac13f7e44a4329e3526aa76e6f1f66dc2394456a",
-    "after": "cc8c6d8b1cbf9325f830fcb6db3c4b66c33157b1e7a3a0a4e89175567f109ad4",
+    "after": "29b1ca640b5b78079cf56e4f60887bc71e7006fa0e2a09140b54684e0fdc81cc",
     "size": 1353728,
     "delta": "07.o115",
-    "checksum": "c1266fbd79ddd07460162b982409c0ad0ba2a1f360f4357ddfd96c25aebd332b"
+    "checksum": "fced3f2d80e0407ec404e5cc69379902c07ab79031c420be62405fdf8a60398f"
   },
   {
     "path": "zone/common/zombie_pentagon_patch.ff",
@@ -74,10 +74,10 @@
   {
     "path": "zone/common/zombie_theater_patch.ff",
     "before": "4c116c295c1c12b24067400fad8ecab4b1da9c5c28adb88c9049126e104cc3df",
-    "after": "0d12b59045f1940c8807e0b084993d64170d482c757aca64d0da93699aa34750",
+    "after": "2572bb9ba64b33f16983e728203925182a740a9d0207d6dbb8a5cbde12c2562b",
     "size": 8540896,
     "delta": "09.o115",
-    "checksum": "fdd176273790a0560b030917e3598a6f0f916de9e3f55e2ab131585f08ef449f"
+    "checksum": "c1cd1eacb37c249b9ea6f8651df515f10e31b4a968e4ddfe9c144a266f003386"
   },
   {
     "path": "zone/common/zombie_cod5_prototype.ff",
@@ -232,11 +232,19 @@
     "checksum": "6d6e3d8fd12ef46d91dfd3daa8d06f2e643e8fde9dbb28dc159a725450372ee6"
   },
   {
+    "path": "zone/common/zombie_moon_patch.ff",
+    "before": "c3bd8f514f986bd10d575f406e7b076fafdea925a3043afd49dd9995e844e1eb",
+    "after": "506a5d920a810d7b5cbec8f228a1ef98477ed4e2dd2f21e99b189407c6f2e818",
+    "size": 91904,
+    "delta": "29.o115",
+    "checksum": "a9728333d813ac7cac89e32a3aea9015b64400c6fee1794633e25303f97838ae"
+  },
+  {
     "path": "ampr_emu.index",
     "before": "f899918aa1805f84a54a737f582e143219a4c09ac887615208abe098cb7ab57b",
-    "after": "07b41eaee20bacb2ce63cf3f72e11b26834a8e83f5488d51c27fc9300a8e4762",
+    "after": "fcdd1b0b2b15d901e952dcdbac50fa6f08940ed25c01aecd70ef0f8373363b1d",
     "size": 137520,
-    "delta": "29.o115",
-    "checksum": "19d01269895e5e0cf27b40907a8d2cf052357a457a4dd0bb48c7e7099b007c9a"
+    "delta": "30.o115",
+    "checksum": "9a075c1958943dddcdc5a15d5fbd05c19eee09f92bbc021057584d1d2a3dc0cc"
   }
 ]

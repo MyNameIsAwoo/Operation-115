@@ -17,6 +17,6 @@ permalink: /shi-no-numa-egg/
 8. **Cleanse the cog with dog-round souls.** Lead hellhound kills to the cog location. When cleansing finishes, collect the silver cog. R195 prevents attaching it until the round in which it was cleansed has ended.
 9. **Place the silver cog in Five’s locker, then retrieve the tube.** The locker stage and Moon tube are quest objects; their order and setup cues are handled by the script.
 10. **Charge the tube at the meteor.** Use the Pack-a-Punched Wunderwaffe on the meteor. The meteor turns blue as the soul charge progresses; the tube then fills from the meteor.
-11. **Put the tube and diary on the desk.** When both are ready, activate the desk to charge the diary. The charged diary pulses blue and is picked up by Richtofen; the quest script grants all perks at this stage.
+11. **Put the tube and diary on the desk.** When both are ready, activate the desk to charge the diary. Pick up the blue pulsing diary to grant everyone all perks. Any character can collect it solo. In co-op, Richtofen must collect it.
 12. **Survive the horde.** The final sequence spawns escalating waves, raises zombie health, adds super sprinters and hellhounds, and plays the `warning` alarm at each escalation. The horde time is displayed on the defeat screen.
 13. **Finish at the teleporter pad.** Activate the powered pad to freeze players and exit as a win.
