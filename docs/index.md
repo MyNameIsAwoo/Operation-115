@@ -9,10 +9,12 @@ permalink: /
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
   <p>HOWL’s Operation 115 mod overhauls Zombies on the native PS5 version of <em>Call of Duty: Black Ops</em> with five independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.</p>
-  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R410 · Shangri-La</span></div>
+  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R414 · Vault escape</span></div>
 </section>
 
-**[Download R410](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r410/Operation-115-R410.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+**[Download R414](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r414/Operation-115-R414.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+
+**New in R414** — Call of the Dead has an optional vault escape in solo, co-op and System Link. On Shangri-La, one Focusing Stone pickup grants all eight perks to the entire team.
 
 Solo players get a random character on Shi No Numa, Der Riese, Kino der Toten, Ascension and Shangri-La. Any character can finish those quests solo. On Moon, solo players start as Richtofen with the Golden Rod and Focusing Stone already combined. Moon’s co-op prerequisites are unchanged.
 

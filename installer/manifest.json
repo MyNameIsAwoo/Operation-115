@@ -226,10 +226,10 @@
   {
     "path": "zone/common/zombie_temple_patch.ff",
     "before": "9ed35ea28850d36ea955f80d1797e2333f85f6cc86e34202592744020f7163a9",
-    "after": "3a95dca62922e6ca8c133996d82dffe46d014d28b2027fade777fcc685b5d2cd",
+    "after": "5e84b9b6a6aed36adbf1a79a3e52d2c646a0ca875fbe29afa5c2e7607adafe9c",
     "size": 1029952,
     "delta": "28.o115",
-    "checksum": "6d6e3d8fd12ef46d91dfd3daa8d06f2e643e8fde9dbb28dc159a725450372ee6"
+    "checksum": "24223c7b00380447c222cd4462671450d436e1aa0e58224d2817c2e1983778ed"
   },
   {
     "path": "zone/common/zombie_moon_patch.ff",
@@ -240,11 +240,19 @@
     "checksum": "a9728333d813ac7cac89e32a3aea9015b64400c6fee1794633e25303f97838ae"
   },
   {
+    "path": "zone/common/zombie_coast_patch.ff",
+    "before": "27ebb6660fcbbdec4f6a64afd5781b3d6d3ee6d3ee58b88a6dc799581d6da83d",
+    "after": "312defa065f852ef83dc49a044f116e33dbc3c2906b3e6cc741ca69b30fa1a43",
+    "size": 633632,
+    "delta": "30.o115",
+    "checksum": "1ab13c5ec5018c16a155c3a87b496e4d638ccef0292d04c55d7a1c3373c1c063"
+  },
+  {
     "path": "ampr_emu.index",
     "before": "f899918aa1805f84a54a737f582e143219a4c09ac887615208abe098cb7ab57b",
-    "after": "fcdd1b0b2b15d901e952dcdbac50fa6f08940ed25c01aecd70ef0f8373363b1d",
+    "after": "a206b9a17bf07f3a622e862ada52caeeb39018a576ea34f85a967982c310c254",
     "size": 137520,
-    "delta": "30.o115",
-    "checksum": "9a075c1958943dddcdc5a15d5fbd05c19eee09f92bbc021057584d1d2a3dc0cc"
+    "delta": "31.o115",
+    "checksum": "70f2dc36aff4a12ceb17b0ad75fcbe4141be7d19527906f4e236d62201d203a5"
   }
 ]

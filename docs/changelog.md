@@ -5,6 +5,11 @@ description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
+## R414 · Vault escape and shared perks
+
+- **Call of the Dead** — Rescue Ultimis to grant all eight base perks to the team in solo, co-op and System Link. Keep playing with your perks or gather all living players at the sparking vault door. Face the door and hold **Use for 2 seconds** to end the match. Release early to cancel.
+- **Shangri-La** — When one player takes the Focusing Stone, everyone gets all eight base perks and keeps them after going down. Only the player who picks it up carries the stone.
+
 ## R410 · Crew selection and Moon
 
 Solo players get a random character on Shi No Numa, Der Riese, Kino der Toten, Ascension and Shangri-La. Any character can finish those quests solo. On Moon, solo players start as Richtofen with the Golden Rod and Focusing Stone already combined. Moon’s co-op prerequisites are unchanged.

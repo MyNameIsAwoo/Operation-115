@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Shi No Numa - Dear Diary...
-description: Dear Diary steps, required round changes, rewards and escape in R410.
+description: Dear Diary steps, required round changes, rewards and escape in R414.
 permalink: /shi-no-numa-egg/
 ---
 

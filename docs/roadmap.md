@@ -1,15 +1,18 @@
 ---
 layout: default
 title: Playtest checklist
-description: R410 console checks.
+description: R414 console checks.
 permalink: /roadmap/
 ---
 
 ## In development
 
-Grand Scheme is a campaign prototype. Its version of Five, “Classified,” is being tested with Ultimis voices, Hellhound rounds in place of the Pentagon Thief and a custom intro. The planned quest leads to Groom Lake. R410 keeps the original Five crew, Pentagon Thief and intro.
+Grand Scheme is a campaign prototype. Its version of Five, “Classified,” is being tested with Ultimis voices, Hellhound rounds in place of the Pentagon Thief and a custom intro. The planned quest leads to Groom Lake. R414 keeps the original Five crew, Pentagon Thief and intro.
 
 ## Next playtests
+
+- Have one player take the Focusing Stone. Check all eight perks on each teammate after a revive.
+- Test the vault in solo, co-op and System Link. Cancel the hold, move a teammate away, then regroup and finish the escape.
 
 - Check the combined device on a fresh solo Moon game.
 - Finish Kino and Shi No Numa solo as each character and verify the co-op roles after respawning.

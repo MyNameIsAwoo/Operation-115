@@ -1,23 +1,25 @@
-# Operation 115 R410
+# Operation 115 R414
 
 Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with solo and co-op Easter eggs, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.
+
+**New in R414** — Call of the Dead has an optional vault escape in solo, co-op and System Link. On Shangri-La, one Focusing Stone pickup grants all eight perks to the entire team.
 
 Solo players get a random character on Shi No Numa, Der Riese, Kino der Toten, Ascension and Shangri-La. Any character can finish those quests solo. On Moon, solo players start as Richtofen with the Golden Rod and Focusing Stone already combined. Moon’s co-op prerequisites are unchanged.
 
 [Jump to the six Easter egg walkthroughs](#easter-egg-walkthroughs)
 
-## Install R410
+## Install R414
 
-[Download the R410 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r410/Operation-115-R410.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
+[Download the R414 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r414/Operation-115-R414.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
 
 You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. If you have an earlier mod build, restore it with its own installer first or start with a clean copy. Keep a separate copy of your original game and saves.
 
 1. Extract the installer ZIP outside the game folder. Install 64-bit Python 3.12 if needed. No extra Python packages are required.
 2. Run **Check.cmd**. At the prompt, drag in the folder containing `eboot.bin`, `ampr_emu.index`, `sce_sys` and `zone`, then press Enter.
-3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 31 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
-4. Wait for **Verified 31 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
+3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 32 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
+4. Wait for **Verified 32 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
 
-To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r410-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
+To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r414-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
 
 On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the extracted installer, then substitute `install` or `restore` for `check`. The installer works offline. It contains binary differences and requires the original files. The GitHub source ZIP lacks the release data.
 
@@ -142,8 +144,8 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 | 7 | Co-op only<br>**Set the lighthouse dials** | From top to bottom, aim for **yellow 2, orange 7, blue 4, purple 6**. The dials move their neighbors. Set yellow to 2, turn blue until orange reads 7, set purple to 6, turn orange until blue reads 4, then restore yellow to 2. |
 | 8 | **Send a human up the beam** | At the base of the lighthouse, turn a zombie into a human with the V-R11. Once the human enters the green beam, deal enough damage to down them before they reach the top. |
 | 9 | **Deliver the Golden Rod** | Collect it at the bottom of the stairs and send it through the tube beside the metal door. Let the crew finish speaking, then knife the sparking fuse box. |
-| — | **Reward** | All eight base perks plus a Wunderwaffe drop outside the door. Upgrades stay active. Downed players get missing perks on return. Free Quick Revive uses no solo purchase. |
-| — | **Escape** | **None.** Freeing the crew completes the quest. The match continues. |
+| — | **Reward** | Everyone gets all eight base perks. A Wunderwaffe drops outside the door. Upgrades stay active. Downed players get missing perks on return. Free Quick Revive uses no solo purchase. |
+| — | **Escape** | Keep playing with your perks or gather all living players at the sparking vault door. Face the door and hold **Use for 2 seconds** to end the match. Release early to cancel. |
 
 [Generator, radio and foghorn photos](https://codzmwiki.com/guides/bo1-call-of-the-dead) · [Co-op puzzle reference](https://steamcommunity.com/sharedfiles/filedetails/?id=2910967826)
 
@@ -171,10 +173,10 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 | 9 | **Recover the dynamite** | Knife the four gongs that resonate together. A red crystal marks a wrong gong. Shoot the crystal holding the dynamite with the Fractalizer. Catch the bag or pick it up where it lands before the step resets. |
 | 10 | **Shrink the meteor** | Shoot the crystal above the mud maze with the Fractalizer. The shot bounces toward the meteor above Pack-a-Punch. |
 | 11 | **Collect the Focusing Stone** | Climb the Pack-a-Punch stairs and use the wall to give Brock and Gary the dynamite. Once the blast clears, reopen the stairs and take the stone from the altar. |
-| — | **Reward** | The player who takes the Focusing Stone gains permanent perks. |
+| — | **Reward** | When one player takes the Focusing Stone, everyone gets all eight base perks and keeps them after going down. Only the player who picks it up carries the stone. |
 | — | **Escape** | **Optional.** Gather everyone on the spawn pad. Hold Use for **0.5 seconds**. The same player fires either Baby Gun within **1 second** of the sparks. Lightning continues until Game Over. |
 
-[Tablet and gong locations](https://steamcommunity.com/sharedfiles/filedetails/?id=2461194923) · Use the R410 player counts above.
+[Tablet and gong locations](https://steamcommunity.com/sharedfiles/filedetails/?id=2461194923) · Use the R414 player counts above.
 
 </details>
 
@@ -267,6 +269,6 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 
 ## Build notes
 
-Offline tests verified installation and restoration of all 31 files. The Call of the Dead reward still needs solo and co-op console testing. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
+Offline tests verified installation and restoration of all 32 files. The vault escape and shared Focusing Stone reward still need in-game testing. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
 
 Kino, Ascension and Shangri-La have no test shortcuts. Quest progression, weapons and points follow normal gameplay.

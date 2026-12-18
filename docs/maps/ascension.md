@@ -5,7 +5,7 @@ description: Solo and co-op Easter egg walkthrough. Contains spoilers.
 permalink: /maps/ascension/
 ---
 
-Ascension supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), including Dying Wish and the 100-point reward for going prone at each machine. R410 has no cross-map completion requirement.
+Ascension supports [Perk Upgrades 2.0]({{ "/perks/" | relative_url }}), including Dying Wish and the 100-point reward for going prone at each machine. R414 has no cross-map completion requirement.
 
 Solo players get a random character. In co-op, players get distinct characters and keep them through respawns.
 
