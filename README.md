@@ -28,31 +28,24 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 <details>
 <summary><strong>Shi No Numa — Dear Diary…</strong></summary>
 
-**Bring** a Pack-a-Punched bullet weapon and a Wunderwaffe DG-2. Upgrade the Wunderwaffe before the meteor step.
+**Bring** a Pack-a-Punched bullet weapon and a Wunderwaffe DG-2. Upgrade the Wunderwaffe before step 10.
 
-**Solo** · Any character can collect the charged diary.
+**Solo** · Any character can take the charged diary.
 
-**Co-op** · Richtofen must collect it.
+**Co-op** · Richtofen must take the charged diary. Revive downed teammates before picking it up so they receive the perks.
 
-| Step | Objective | What to do |
-| :---: | --- | --- |
-| 1 | **Find the diary** | Hold Use to pick up Richtofen’s diary and start the radio sequence. |
-| 2 | **Tune the spawn radios** | Follow the cues for the active radio. The order changes between attempts. |
-| 3 | **Shoot the hut radios** | Hit all four hidden radios with Pack-a-Punched bullets. Only one is active at a time. |
-| 4 | **Activate the controls** | Use the panel and then the console. |
-| 5 | **Strike the radio tower** | Shoot it with the Wunderwaffe. An electrical flash confirms the hit. |
-| 6 | **Fish for the cog** | Use the fishing pole at the active fishing spot and reel in the cog. |
-| 7 | **Run the Flogger** | Place the cog under the trap, activate it and retrieve the bloodied cog. |
-| 8 | **Cleanse the cog** | Kill hellhounds beside it until it turns silver. Pick it up and finish the round. |
-| 9 | **Open the locker** | Fit the silver cog to the locker and take the tube. |
-| 10 | **Charge the tube** | Shoot the meteor with the upgraded Wunderwaffe. Kill zombies nearby until the meteor turns blue and fills the tube. |
-| 11 | **Charge the diary** | Put the tube and diary on the desk. Activate the desk, then collect the diary when it pulses blue. |
+**New round required** · After the spawn radios (2), after the tower strike (5) and after the cog turns silver (8). Steps **3–5** can be done together, as can **6–7**.
 
-#### Reward and ending
-
-**Reward** · Picking up the charged diary grants everyone all eight base perks.
-
-**Escape** · Survive the escalating waves of zombies and hellhounds. Activate the powered teleporter pad to end the match.
+| Step | Objective | What to do | Reward | Escape |
+| :---: | --- | --- | --- | --- |
+| 1 | **Find the diary** | Unlock all four huts. Shoot the glowing footlocker with a Pack-a-Punched bullet weapon. Hold Use on the diary for **one second**. | — | — |
+| 2 | **Tune the spawn radios** | Follow the cues and tune all three in one round. A wrong radio locks the puzzle until the next round. An unfinished sequence resets when the round changes. | — | — |
+| 3–5 | **Radios and tower** | **New round after step 2.**<br>**3.** Shoot all four hidden hut radios with Pack-a-Punched bullets, one active radio at a time.<br>**4.** Hold Use for **half a second** at the panel, then at the console.<br>**5.** Shoot the top of the radio tower with either Wunderwaffe. Look for lightning. | — | — |
+| 6–7 | **Fishing and Flogger** | **New round after step 5.**<br>**6.** Take the pole. At the bubbles, hold Use for **10 seconds solo** or **20 seconds in co-op**. Damage or releasing early moves the spot. Collect the cog.<br>**7.** Place it under the Flogger. Get **15 trap kills**, then collect the bloodied cog. | — | — |
+| 8 | **Cleanse the cog** | Place the bloodied cog on the table. Kill **5 hellhounds** nearby. Pick up the cog when it turns silver. | — | — |
+| 9 | **Open the locker** | **New round after the cog turns silver.** If you collected it in a later round, you can use it immediately. Fit the silver cog to the locker and take the tube. | — | — |
+| 10 | **Fill the tube** | Place the tube near the meteor. Use the upgraded Wunderwaffe to kill zombies near the meteor or tube. You need **40 kills solo**, plus **10 for each additional player**. Once the meteor turns blue, shoot it with the upgraded Wunderwaffe. Wait for the tube to fill, then collect it. | — | — |
+| 11 | **Charge the diary** | Place the full tube and diary on the desk. Use the center of the desk, then take the diary when it pulses blue. The horde begins immediately. | All standing players get all eight base perks. | The diary carrier can hold Use on the powered pad for **1.5 seconds** to end the match. Stay longer to fight the horde. |
 
 </details>
 
@@ -65,18 +58,12 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 
 **Co-op** · All living players must be on the pad for the escape.
 
-| Step | Objective | What to do |
-| :---: | --- | --- |
-| 1 | **Complete the Fly Trap** | Shoot the control panel beyond the fence with a Pack-a-Punched weapon. Find and shoot both teddy bears and the monkey. |
-| 2 | **Shoot the clock** | Finish shopping first. Hitting the clock above spawn with the Wunderwaffe cuts power and locks the perk machines and Pack-a-Punch. |
-| 3 | **Reset the breakers** | Count the red flashes on each lamp. Hold Use at the switches in order from **one flash to four**. Green confirms a correct switch. A mistake sends you back to one. The order changes each match. |
-| 4 | **Place the diary** | Follow the blue glow near the teleporter. Face the spot and hold Use for **one second**. Power returns and the sky changes. |
-
-#### Reward and ending
-
-**Reward** · Placing Richtofen’s diary grants the team the base perks. You can keep playing.
-
-**Optional escape** · Gather on the pad with the Moon travel prompt. Hold Use for **half a second**. The same player must fire the Wunderwaffe within **one second** of the sparks. Stay on the pad. If you miss, release Use and wait for the reset. The teleport ends the match without loading Moon.
+| Step | Objective | What to do | Reward | Escape |
+| :---: | --- | --- | --- | --- |
+| 1 | **Complete the Fly Trap** | Shoot the control panel beyond the fence with a Pack-a-Punched weapon. Find and shoot both teddy bears and the monkey. | — | — |
+| 2 | **Shoot the clock** | Finish shopping first. Hitting the clock above spawn with the Wunderwaffe cuts power and locks the perk machines and Pack-a-Punch. | — | — |
+| 3 | **Reset the breakers** | Count the red flashes on each lamp. Hold Use at the switches in order from **one flash to four**. Green confirms a correct switch. A mistake sends you back to one. The order changes each match. | — | — |
+| 4 | **Place the diary** | Follow the blue glow near the teleporter. Face the spot and hold Use for **one second**. Power returns and the sky changes. | All eight base perks for the team. | **Optional.** Gather on the Moon pad. Hold Use for **0.5 seconds**. The same player fires either Wunderwaffe within **1 second** of the sparks. Stay on the pad. Release Use and retry if needed. The match ends without loading Moon. |
 
 </details>
 
@@ -89,25 +76,12 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 
 **Co-op** · Riders search separate rooms. Richtofen activates the escape trip, wears the suit and launches the lander.
 
-| Step | Objective | What to do |
-| :---: | --- | --- |
-| 1 | **Link the teleporter** | Turn on power and link the stage teleporter to the lobby pad. Start on any round and re-link as needed. |
-| 2 | **Search the side rooms** | After **30 seconds** in Pack-a-Punch, you have **10 seconds** to search. Get close, look directly at the object and press Use. Each pickup has four possible spots and stays put if missed.<br><br>**Samantha’s clean bedroom** — Collect the fuse.<br>**Samantha’s ruined bedroom** — Collect the lander control module.<br>**Interrogation room** — Collect the helmet.<br>**Pentagon** — Use the model rocket and listen for the launch. |
-| 3 | **Complete one objective per round** | Rooms appear in random order, with unfinished rooms first. The first success counts for the whole team. A pickup sound confirms an item and a switch sound marks the next unlock. If nobody succeeds, retry after cooldown in the same round. Pack-a-Punch stays available between objectives. |
-| 4 | **Return to the lobby** | After the fourth objective, wait for the team to return. The escape route opens next round. |
-
-#### Reward and ending
-
-**Reward** · All standing players receive all eight base perks once, including teammates who stayed behind. Existing 2.0 upgrades stay active. You can still lose perks on a down.
-
-#### Optional escape
-
-| Step | Objective | What to do |
-| :---: | --- | --- |
-| 1 | **Break through** | Gather on the pad and activate the teleporter. After Pack-a-Punch, shoot the white boarded door at the end of the hallway with the Thundergun or Zeus Cannon before the return trip. Watch the barricade behind you. |
-| 2 | **Open the hatch** | Insert the fuse in the cabinet beside the fallen projector. The screen rises. |
-| 3 | **Suit up** | Place the helmet at the suit station, release Use, then hold Use for **three seconds** to put the suit on. |
-| 4 | **Launch** | Hold Use for **three seconds** at the lander’s center to install the module. Damage interrupts timed actions. Gather all living riders on the pad and have the suited player press Use to end the match. |
+| Step | Objective | What to do | Reward | Escape |
+| :---: | --- | --- | --- | --- |
+| 1 | **Link the teleporter** | Turn on power and link the stage teleporter to the lobby pad. Start on any round and re-link as needed. | — | — |
+| 2 | **Search the side rooms** | After **30 seconds** in Pack-a-Punch, you have **10 seconds** to search. Get close, look directly at the object and press Use. Each pickup has four possible spots and stays put if missed.<br><br>**Samantha’s clean bedroom** — Collect the fuse.<br>**Samantha’s ruined bedroom** — Collect the lander control module.<br>**Interrogation room** — Collect the helmet.<br>**Pentagon** — Use the model rocket and listen for the launch. | — | — |
+| 3 | **Complete one objective per round** | Rooms appear in random order, with unfinished rooms first. The first success counts for the whole team. A pickup sound confirms an item and a switch sound marks the next unlock. If nobody succeeds, retry after cooldown in the same round. Pack-a-Punch stays available between objectives. | — | — |
+| 4 | **Return to the lobby** | After the fourth objective, wait for the team to return. The escape route opens next round. | All standing players get all eight base perks once, including those who stayed behind. Upgrades stay active. Going down can still cost perks. | **Optional, next round.** Gather on the pad. The pilot activates the teleporter.<br>**1.** After Pack-a-Punch, blast the white boarded door at the end of the hall with the Thundergun or Zeus Cannon. Watch the barricade behind you.<br>**2.** Fit the fuse beside the fallen projector to open the hatch.<br>**3.** Place the helmet at the suit station, release Use, then hold it for **3 seconds** to suit up.<br>**4.** Hold Use for **3 seconds** at the lander’s center to install the module. Damage interrupts both timed actions. Gather all living riders on the pad. The suited pilot presses Use to launch. |
 
 </details>
 
@@ -120,20 +94,14 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 
 **Co-op** · Assign one switch per player. For the lander, split into a rider and a caller.
 
-| Step | Objective | What to do |
-| :---: | --- | --- |
-| 1 | **Move the generator** | Throw a Gersh Device beside the sparking generator outside the base entrance. Once it disappears, go to the Storage lander. |
-| 2 | **Reroute power** | Follow the red cable to the computer. Press Use on the static-filled screen and check for a logo. |
-| 3 | **Press the switches** | During a monkey round, look near Juggernog, Speed Cola, PhD Flopper and Stamin-Up. In solo, use any one. In co-op, press different switches within **half a second** of each other. Retry if you hear the denial sound. |
-| 4 | **Hold the pressure plate** | Stand together on the rocket launch pad for **two minutes**. Watch the wall clock. Leaving resets the timer. |
-| 5 | **Spell LUNA** | Start with the lander at the **Centrifuge**. Call it from each destination below. Buying a ride resets the sequence. Solo letters register on landing. In co-op, keep one player aboard while another calls.<br><br>**L** — Storage<br>**U** — Centrifuge<br>**N** — Catwalk<br>**A** — Storage |
-| 6 | **Free Gersh** | Throw a Gersh Device at the glowing spot beside the Storage lander. Fire both upgraded weapons into the black hole before it closes. In co-op, detonate Matryoshka Dolls at the same spot. |
-
-#### Reward and ending
-
-**Reward** · Everyone receives all eight base perks instead of the 90-second Death Machine. Existing upgrades stay active. Downed players receive missing perks when they return.
-
-**Optional escape** · After Samantha screams, find the purple portal where Gersh rose. Gather all living players nearby and have one player hold Use for **two seconds**. The Siberia escape ends the match without loading Call of the Dead.
+| Step | Objective | What to do | Reward | Escape |
+| :---: | --- | --- | --- | --- |
+| 1 | **Move the generator** | Throw a Gersh Device beside the sparking generator outside the base entrance. Once it disappears, go to the Storage lander. | — | — |
+| 2 | **Reroute power** | Follow the red cable to the computer. Press Use on the static-filled screen and check for a logo. | — | — |
+| 3 | **Press the switches** | During a monkey round, look near Juggernog, Speed Cola, PhD Flopper and Stamin-Up. In solo, use any one. In co-op, press different switches within **half a second** of each other. Retry if you hear the denial sound. | — | — |
+| 4 | **Hold the pressure plate** | Stand together on the rocket launch pad for **two minutes**. Watch the wall clock. Leaving resets the timer. | — | — |
+| 5 | **Spell LUNA** | Start with the lander at the **Centrifuge**. Call it from each destination below. Buying a ride resets the sequence. Solo letters register on landing. In co-op, keep one player aboard while another calls.<br><br>**L** — Storage<br>**U** — Centrifuge<br>**N** — Catwalk<br>**A** — Storage | — | — |
+| 6 | **Free Gersh** | Throw a Gersh Device at the glowing spot beside the Storage lander. Fire both upgraded weapons into the black hole before it closes. In co-op, detonate Matryoshka Dolls at the same spot. | All eight base perks replace the 90-second Death Machine. Upgrades stay active. Downed players get missing perks on return. | **Optional.** After Samantha screams, gather all living players at the purple portal where Gersh rose. One player holds Use for **2 seconds**. The Siberia escape ends the match without loading Call of the Dead. |
 
 </details>
 
@@ -146,23 +114,17 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 
 **Co-op** · Complete all nine steps for Ensemble Cast. Have one player catch the vodka and split the foghorns between two players.
 
-| Step | Objective | What to do |
-| :---: | --- | --- |
-| 1 | **Restore the fuse** | Turn on power aboard the ship. Knife the metal door below PhD Flopper and listen to the trapped crew. Search the room upstairs for the fuse, then fit it into the box beside the door. |
-| 2 | **Disable the four generators** | Use explosive splash to put out each red light. Check opposite the metal door, in the water behind the ship near the MPL, in the water by the ship shortcut to spawn and outside the Stamin-Up window. Return to the door and knife it. **Solo players go to step 5.** |
-| 3 | Co-op only<br>**Deliver the vodka** | Check the railings around PhD Flopper, the nearby Mystery Box, the MPL and the walkway between the ship halves. Stand below the frozen bottle while a teammate knives it loose. Send it through the tube left of the door, knife the door and listen. |
-| 4 | Co-op only<br>**Activate the radios** | Use the small radios in order. Start on the cabinet below the power room, then the barrel by Stamin-Up, the shipping container by the lighthouse zipline landing and finally the cabinet under the stairs by the metal door. |
-| 5 | **Set the ship controls** | In the power room, turn the wheel so the brown handle points down and right, around **5 o’clock**. From their starting positions, pull the levers **left once, middle zero, right three times**. Watch for the submarine. **Solo players go to step 8.** |
-| 6 | Co-op only<br>**Answer the foghorns** | Alternate between the lighthouse and the Speed Cola slide in this order.<br><br>**1** — At the water’s edge outside the lighthouse<br>**2** — Around the right corner at the bottom of the ice slide<br>**3** — Against the lighthouse wall, left of the doorway<br>**4** — On the rock straight ahead beyond the slide exit |
-| 7 | Co-op only<br>**Set the lighthouse dials** | From top to bottom, aim for **yellow 2, orange 7, blue 4, purple 6**. The dials move their neighbors. Set yellow to 2, turn blue until orange reads 7, set purple to 6, turn orange until blue reads 4, then restore yellow to 2. |
-| 8 | **Send a human up the beam** | At the base of the lighthouse, turn a zombie into a human with the V-R11. Once the human enters the green beam, deal enough damage to down them before they reach the top. |
-| 9 | **Deliver the Golden Rod** | Collect it at the bottom of the stairs and send it through the tube beside the metal door. Let the crew finish speaking, then knife the sparking fuse box. |
-
-#### Reward and ending
-
-**Reward** · Everyone gets all eight base perks and keeps existing 2.0 upgrades. Downed teammates receive missing perks when they return. The free solo Quick Revive doesn’t count against your purchases.
-
-**Keep playing** · Collect the Wunderwaffe drop outside the door. Freeing the crew completes the quest and leaves the match running.
+| Step | Objective | What to do | Reward | Escape |
+| :---: | --- | --- | --- | --- |
+| 1 | **Restore the fuse** | Turn on power aboard the ship. Knife the metal door below PhD Flopper and listen to the trapped crew. Search the room upstairs for the fuse, then fit it into the box beside the door. | — | — |
+| 2 | **Disable the four generators** | Use explosive splash to put out each red light. Check opposite the metal door, in the water behind the ship near the MPL, in the water by the ship shortcut to spawn and outside the Stamin-Up window. Return to the door and knife it. **Solo players go to step 5.** | — | — |
+| 3 | Co-op only<br>**Deliver the vodka** | Check the railings around PhD Flopper, the nearby Mystery Box, the MPL and the walkway between the ship halves. Stand below the frozen bottle while a teammate knives it loose. Send it through the tube left of the door, knife the door and listen. | — | — |
+| 4 | Co-op only<br>**Activate the radios** | Use the small radios in order. Start on the cabinet below the power room, then the barrel by Stamin-Up, the shipping container by the lighthouse zipline landing and finally the cabinet under the stairs by the metal door. | — | — |
+| 5 | **Set the ship controls** | In the power room, turn the wheel so the brown handle points down and right, around **5 o’clock**. From their starting positions, pull the levers **left once, middle zero, right three times**. Watch for the submarine. **Solo players go to step 8.** | — | — |
+| 6 | Co-op only<br>**Answer the foghorns** | Alternate between the lighthouse and the Speed Cola slide in this order.<br><br>**1** — At the water’s edge outside the lighthouse<br>**2** — Around the right corner at the bottom of the ice slide<br>**3** — Against the lighthouse wall, left of the doorway<br>**4** — On the rock straight ahead beyond the slide exit | — | — |
+| 7 | Co-op only<br>**Set the lighthouse dials** | From top to bottom, aim for **yellow 2, orange 7, blue 4, purple 6**. The dials move their neighbors. Set yellow to 2, turn blue until orange reads 7, set purple to 6, turn orange until blue reads 4, then restore yellow to 2. | — | — |
+| 8 | **Send a human up the beam** | At the base of the lighthouse, turn a zombie into a human with the V-R11. Once the human enters the green beam, deal enough damage to down them before they reach the top. | — | — |
+| 9 | **Deliver the Golden Rod** | Collect it at the bottom of the stairs and send it through the tube beside the metal door. Let the crew finish speaking, then knife the sparking fuse box. | All eight base perks plus a Wunderwaffe drop outside the door. Upgrades stay active. Downed players get missing perks on return. Free Quick Revive uses no solo purchase. | **None.** Freeing the crew completes the quest. The match continues. |
 
 [Generator, radio and foghorn photos](https://codzmwiki.com/guides/bo1-call-of-the-dead) · [Co-op puzzle reference](https://steamcommunity.com/sharedfiles/filedetails/?id=2910967826)
 
@@ -177,25 +139,19 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 
 **Co-op** · Have each player press a different button, match both sets of tiles and leave one player free to operate the slide lever.
 
-| Step | Objective | What to do |
-| :---: | --- | --- |
-| 1 | **Start the eclipse** | Turn on both power switches. Press the skull buttons around Quick Revive together, one per player. Restart the eclipse whenever daylight returns. If time runs out, retry the current step. |
-| 2 | **Match the tiles** | Follow the digging sound to the tunnel on the left side of spawn. Press the wall button to start the tiles. In solo, step on all 12 tiles on the first side you enter. In co-op, reveal a symbol, step off and have a teammate find its match across the map. Clear all 12 pairs. |
-| 3 | **Ride the water slide** | In co-op, everyone except the last rider waits on the grate at the bottom. The last rider presses Use at the lever on the right while sliding down. In solo, go straight for the lever. |
-| 4 | **Move the crystal** | Knock the crystal above the slide down with an explosion. Shrink it with the Baby Gun, knife it down the slide and follow it onto the geyser to launch it. |
-| 5 | **Ignite the gas** | Have a Napalm Zombie ready before starting the eclipse. Turn the red valve in the tunnel four times. Lead the Napalm Zombie past all four leaks, then pull the lever beside the valve in the same eclipse. |
-| 6 | **Plug the tunnel holes** | Place Spike-mores facing the four holes in the tunnel beyond the bridge. Lead zombies over the traps until bamboo plugs each hole. Press the protruding brick on the rock in the pool at the tunnel exit. |
-| 7 | **Reveal the symbols** | Knife all 12 stone tablets around the map. From the minecart, blow up the wooden teepee beyond the hut on the left. |
-| 8 | **Set the mud maze dials** | Enter from spawn. Set the near left to **4**, far left to **3**, near right to **1** and far right to **16**. Each dot counts as one. The symbol for 16 combines a bracket, a line and a dot. |
-| 9 | **Recover the dynamite** | Knife the four gongs that resonate together. A red crystal marks a wrong gong. Shoot the crystal holding the dynamite with the Fractalizer. Catch the bag or pick it up where it lands before the step resets. |
-| 10 | **Shrink the meteor** | Shoot the crystal above the mud maze with the Fractalizer. The shot bounces toward the meteor above Pack-a-Punch. |
-| 11 | **Collect the Focusing Stone** | Climb the Pack-a-Punch stairs and use the wall to give Brock and Gary the dynamite. Once the blast clears, reopen the stairs and take the stone from the altar. |
-
-#### Reward and ending
-
-**Reward** · The player who takes the Focusing Stone gains permanent perks. The spawn teleporter unlocks for the team.
-
-**Optional escape** · Gather everyone on the spawn pad. Hold Use for **half a second**, then fire either Baby Gun within **one second** of the sparks. Lightning strikes the center, then continues around the rim until Game Over.
+| Step | Objective | What to do | Reward | Escape |
+| :---: | --- | --- | --- | --- |
+| 1 | **Start the eclipse** | Turn on both power switches. Press the skull buttons around Quick Revive together, one per player. Restart the eclipse whenever daylight returns. If time runs out, retry the current step. | — | — |
+| 2 | **Match the tiles** | Follow the digging sound to the tunnel on the left side of spawn. Press the wall button to start the tiles. In solo, step on all 12 tiles on the first side you enter. In co-op, reveal a symbol, step off and have a teammate find its match across the map. Clear all 12 pairs. | — | — |
+| 3 | **Ride the water slide** | In co-op, everyone except the last rider waits on the grate at the bottom. The last rider presses Use at the lever on the right while sliding down. In solo, go straight for the lever. | — | — |
+| 4 | **Move the crystal** | Knock the crystal above the slide down with an explosion. Shrink it with the Baby Gun, knife it down the slide and follow it onto the geyser to launch it. | — | — |
+| 5 | **Ignite the gas** | Have a Napalm Zombie ready before starting the eclipse. Turn the red valve in the tunnel four times. Lead the Napalm Zombie past all four leaks, then pull the lever beside the valve in the same eclipse. | — | — |
+| 6 | **Plug the tunnel holes** | Place Spike-mores facing the four holes in the tunnel beyond the bridge. Lead zombies over the traps until bamboo plugs each hole. Press the protruding brick on the rock in the pool at the tunnel exit. | — | — |
+| 7 | **Reveal the symbols** | Knife all 12 stone tablets around the map. From the minecart, blow up the wooden teepee beyond the hut on the left. | — | — |
+| 8 | **Set the mud maze dials** | Enter from spawn. Set the near left to **4**, far left to **3**, near right to **1** and far right to **16**. Each dot counts as one. The symbol for 16 combines a bracket, a line and a dot. | — | — |
+| 9 | **Recover the dynamite** | Knife the four gongs that resonate together. A red crystal marks a wrong gong. Shoot the crystal holding the dynamite with the Fractalizer. Catch the bag or pick it up where it lands before the step resets. | — | — |
+| 10 | **Shrink the meteor** | Shoot the crystal above the mud maze with the Fractalizer. The shot bounces toward the meteor above Pack-a-Punch. | — | — |
+| 11 | **Collect the Focusing Stone** | Climb the Pack-a-Punch stairs and use the wall to give Brock and Gary the dynamite. Once the blast clears, reopen the stairs and take the stone from the altar. | The player who takes the Focusing Stone gains permanent perks. | **Optional.** Gather everyone on the spawn pad. Hold Use for **0.5 seconds**. The same player fires either Baby Gun within **1 second** of the sparks. Lightning continues until Game Over. |
 
 [Tablet and gong locations](https://steamcommunity.com/sharedfiles/filedetails/?id=2461194923) · Use the R410 player counts above.
 
