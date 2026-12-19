@@ -5,7 +5,7 @@ description: Choose your Pentagon crew and find the teleporter parts.
 permalink: /maps/five/
 ---
 
-## New in 1.0
+## Classified — Are We There Yet?
 
 **Classified** sends Dempsey, Nikolai, Takeo and Richtofen to a dark Pentagon. Restore power, survive Hellhounds in red fog, and build a teleporter amplifier to escape. Select **Five** for the original crew, intro and Pentagon Thief.
 

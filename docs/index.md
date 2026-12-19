@@ -35,7 +35,7 @@ Grand Scheme is a Zombies campaign in development. The planned route follows Ult
 
 Solo players get a random character on Shi No Numa, Der Riese, Kino der Toten, Ascension and Shangri-La. Any character can finish those quests solo. On Moon, solo players start as Richtofen with the Golden Rod and Focusing Stone already combined. Moon’s co-op prerequisites are unchanged.
 
-[Classified walkthrough]({{ "/maps/five/" | relative_url }}) · [Moon walkthrough]({{ "/maps/moon/" | relative_url }})
+[Classified — Are We There Yet?]({{ "/maps/five/" | relative_url }}) · [Moon walkthrough]({{ "/maps/moon/" | relative_url }})
 
 ## What’s in the project
 

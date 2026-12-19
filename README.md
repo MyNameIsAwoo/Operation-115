@@ -198,7 +198,7 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 </details>
 
 <details>
-<summary><strong>Classified — Pentagon escape</strong></summary>
+<summary><strong>Classified — Are We There Yet?</strong></summary>
 
 The first Hellhound wave arrives on round 4, 5 or 6, even with the power off. Expect another wave every four or five rounds. The red light and fog lift when the last dog dies.
 
