@@ -11,7 +11,7 @@ permalink: /maps/
   <a class="card" href="{{ '/maps/shi-no-numa/' | relative_url }}"><h3>Shi No Numa</h3><p>Custom multi-stage easter egg.</p></a>
   <a class="card" href="{{ '/maps/der-riese/' | relative_url }}"><h3>Der Riese</h3><p>Expanded Easter egg quest.</p></a>
   <a class="card" href="{{ '/maps/kino-der-toten/' | relative_url }}"><h3>Kino der Toten</h3><p>New Easter egg quest.</p></a>
-  <a class="card" href="{{ '/maps/five/' | relative_url }}"><h3>Five</h3><p>Shared perk upgrades and map-specific asset work.</p></a>
+  <a class="card" href="{{ '/maps/five/' | relative_url }}"><h3>Five and Classified</h3><p>Hellhounds, amplifier locations and the Pentagon escape.</p></a>
   <a class="card" href="{{ '/maps/ascension/' | relative_url }}"><h3>Ascension - Casimir Mechanism</h3><p>Solo and co-op walkthrough (spoilers).</p></a>
   <a class="card" href="{{ '/maps/call-of-the-dead/' | relative_url }}"><h3>Call of the Dead</h3><p>Shared perk upgrades.</p></a>
   <a class="card" href="{{ '/maps/shangri-la/' | relative_url }}"><h3>Shangri-La</h3><p>Solo quest changes and an optional teleporter ending.</p></a>

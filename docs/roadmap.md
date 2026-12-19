@@ -1,15 +1,19 @@
 ---
 layout: default
 title: Playtest checklist
-description: R414 console checks.
+description: 1.0 console checks.
 permalink: /roadmap/
 ---
 
 ## In development
 
-Grand Scheme is a campaign prototype. Its version of Five, “Classified,” is being tested with Ultimis voices, Hellhound rounds in place of the Pentagon Thief and a custom intro. The planned quest leads to Groom Lake. R414 keeps the original Five crew, Pentagon Thief and intro.
+Grand Scheme is a Zombies campaign in development. The idea is to take the same Ultimis crew from one map to the next. Solve a map’s Easter egg, gather at the exit, and escape together to continue the story. In the prototype, escaping the vault on Call of the Dead takes the crew to Shangri-La.
+
+**Version 1.0 includes Classified as a standalone map.** Select Classified from the Zombies map list to play the Pentagon chapter. The full campaign and automatic transfer into Classified are still in development.
 
 ## Next playtests
+
+- Finish Classified in co-op. Test the red fog when power changes mid-wave and the group departure after a revive.
 
 - Have one player take the Focusing Stone. Check all eight perks on each teammate after a revive.
 - Test the vault in solo, co-op and System Link. Cancel the hold, move a teammate away, then regroup and finish the escape.

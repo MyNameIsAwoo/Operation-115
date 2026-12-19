@@ -20,7 +20,8 @@ def verify_round_trip(release, retail):
         for e in entries:
             path = root / e["path"]
             path.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(retail / e["path"], path)
+            if e["before"] is not None:
+                shutil.copyfile(retail / e["path"], path)
         index = root / "ampr_emu.index"
         index.write_bytes(b"other build")
         try:
@@ -51,7 +52,10 @@ def verify_round_trip(release, retail):
             assert installer.inspect(root, e) == e["after"]
         installer.run(root, "restore")
         for e in entries:
-            assert (root / e["path"]).read_bytes() == (retail / e["path"]).read_bytes()
+            if e["before"] is None:
+                assert not (root / e["path"]).exists()
+            else:
+                assert (root / e["path"]).read_bytes() == (retail / e["path"]).read_bytes()
 
 
 if __name__ == "__main__":

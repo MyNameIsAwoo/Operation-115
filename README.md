@@ -1,31 +1,57 @@
-# Operation 115 R414
+# Operation 115 1.0
 
 Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Black Ops** with solo and co-op Easter eggs, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.
 
-**New in R414** — Call of the Dead has an optional vault escape in solo, co-op and System Link. On Shangri-La, one Focusing Stone pickup grants all eight perks to the entire team.
+## Grand Scheme
+
+Grand Scheme is a Zombies campaign in development. The idea is to take the same Ultimis crew from one map to the next. Solve a map’s Easter egg, gather at the exit, and escape together to continue the story. In the prototype, escaping the vault on Call of the Dead takes the crew to Shangri-La.
+
+**Version 1.0 includes Classified as a standalone map.** Select Classified from the Zombies map list to play the Pentagon chapter. The full campaign and automatic transfer into Classified are still in development.
+
+## New in 1.0
+
+**Classified** sends Dempsey, Nikolai, Takeo and Richtofen to a dark Pentagon. Restore power, survive Hellhounds in red fog, and build a teleporter amplifier to escape. Select **Five** for the original crew, intro and Pentagon Thief.
 
 Solo players get a random character on Shi No Numa, Der Riese, Kino der Toten, Ascension and Shangri-La. Any character can finish those quests solo. On Moon, solo players start as Richtofen with the Golden Rod and Focusing Stone already combined. Moon’s co-op prerequisites are unchanged.
 
-[Jump to the six Easter egg walkthroughs](#easter-egg-walkthroughs)
+[Jump to the seven Easter egg walkthroughs](#easter-egg-walkthroughs)
 
-## Install R414
+## Install 1.0
 
-[Download the R414 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r414/Operation-115-R414.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
+[Download the 1.0 folder installer](https://github.com/MyNameIsAwoo/Operation-115/releases/download/v1.0/Operation-115-1.0.zip) · [All releases](https://github.com/MyNameIsAwoo/Operation-115/releases)
 
 You need your own extracted **PPSA34501 version 01.008.000** retail folder, including all eight language directories. Use a clean copy of the standard build. Backports, older mod builds and package files fail the file checks. If you have an earlier mod build, restore it with its own installer first or start with a clean copy. Keep a separate copy of your original game and saves.
 
 1. Extract the installer ZIP outside the game folder. Install 64-bit Python 3.12 if needed. No extra Python packages are required.
 2. Run **Check.cmd**. At the prompt, drag in the folder containing `eboot.bin`, `ampr_emu.index`, `sce_sys` and `zone`, then press Enter.
-3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer verifies all 32 inputs, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
-4. Wait for **Verified 32 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
+3. Run **Install.cmd** with that same folder. Allow 3 GB of free space on the parent drive. The installer checks 36 original files and the location for the new Classified intro, backs up the originals beside the game folder, rebuilds the changed files locally and verifies them before replacing anything.
+4. Wait for **Verified 37 files**. Transfer the patched game folder to your PS5 using your usual method with the game closed. Keep the backup on your computer.
 
-To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Keep the sibling `.operation115-r414-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
+To undo the changes, run **Restore.cmd** against the same local folder and transfer the restored files. Restore removes the added Classified intro. If your transfer tool only overwrites files, also remove `main/english/video/o115_classified_load.bik` from the console when reverting. Keep the sibling `.operation115-1.0-backup` folder with its original name. If a file check fails, use a fresh retail copy instead of mixing versions.
 
 On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the extracted installer, then substitute `install` or `restore` for `check`. The installer works offline. It contains binary differences and requires the original files. The GitHub source ZIP lacks the release data.
 
 ## Easter egg walkthroughs
 
 Choose any map to start. Expand a guide for spoilers, including the reward and how the match ends. **Use** means the interact button (□ on PlayStation).
+
+<details>
+<summary><strong>Classified — Pentagon escape</strong></summary>
+
+The first Hellhound wave arrives on round 4, 5 or 6, even with the power off. Expect another wave every four or five rounds. The red light and fog lift when the last dog dies.
+
+### Build the teleporter amplifier
+
+Look for sparks near the floor. Face each part and hold **Use** for one second. You can collect the parts in any order once they appear.
+
+1. **Teleporter pad** — Turn on power in the labs. Search the lower War Room floor. The pad appears at one of 12 locations.
+2. **Wiring** — Activate either electric trap on the starting floor. Pick up the wiring that drops on your side of the trap.
+3. **Signal amplifier** — Open all three lab rooms. Search the labs for a sparking component at one of 12 locations.
+4. **Assembly** — Face the sparking main teleporter in the lower War Room. Hold **Use** for two seconds to install the parts you have. You can make several trips or install all three together.
+
+Once the teleporter turns blue, the team receives all eight base perks. Keep playing or gather all living players near the teleporter. Revive anyone who is down, release **Use**, then hold it again for two seconds to depart. **Departure ends the match.**
+
+</details>
 
 <details>
 <summary><strong>Shi No Numa — Dear Diary…</strong></summary>
@@ -176,7 +202,7 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 | — | **Reward** | When one player takes the Focusing Stone, everyone gets all eight base perks and keeps them after going down. Only the player who picks it up carries the stone. |
 | — | **Escape** | **Optional.** Gather everyone on the spawn pad. Hold Use for **0.5 seconds**. The same player fires either Baby Gun within **1 second** of the sparks. Lightning continues until Game Over. |
 
-[Tablet and gong locations](https://steamcommunity.com/sharedfiles/filedetails/?id=2461194923) · Use the R414 player counts above.
+[Tablet and gong locations](https://steamcommunity.com/sharedfiles/filedetails/?id=2461194923) · Use the 1.0 player counts above.
 
 </details>
 
@@ -269,6 +295,6 @@ The imported weapons have revised first-person poses, reloads, firing audio and 
 
 ## Build notes
 
-Offline tests verified installation and restoration of all 32 files. The vault escape and shared Focusing Stone reward still need in-game testing. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
+Offline tests verified installation and restoration of all 37 paths. The vault escape and shared Focusing Stone reward still need in-game testing. The Shi No Numa map archive uses different compression with identical unpacked contents and file length. The PhD fix passed 40 emulated radius checks. A console retest of the original crash is still pending.
 
-Kino, Ascension and Shangri-La have no test shortcuts. Quest progression, weapons and points follow normal gameplay.
+Classified, Kino, Ascension and Shangri-La have no test shortcuts. Quest progression, weapons and points follow normal gameplay.

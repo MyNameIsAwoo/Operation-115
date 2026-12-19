@@ -2,10 +2,10 @@
   {
     "path": "zone/common/common_zombie_patch.ff",
     "before": "3cc54439327c2f5e99c2458a763ed7d9cba40def702178389582fa8351bf901b",
-    "after": "93beb04ab86bb73ef9eb9111fc9da9217623fa53243a2cd307a3fb51901a3f57",
+    "after": "b4f70595fa88516d134abf23aadc18d33c4bc8dea5c18545ca9c137bea547940",
     "size": 6557728,
     "delta": "00.o115",
-    "checksum": "da6869d1b80c6d4faa614dcf5a32dbf142c6eea05a810112773b7043ce38d6af"
+    "checksum": "908d34f885b3e2e81695c4ef4a0287ea368a0c8c706b640be3fa3e7941239dd9"
   },
   {
     "path": "eboot.bin",
@@ -26,26 +26,26 @@
   {
     "path": "zone/common/patch.ff",
     "before": "9c2bc3485e8c9ce474b1cc22efccb791609ad064c7f7b7167842e6dac0f67660",
-    "after": "e6045c40d34e5f70f43875f0c4fc7fb5026350748befc0c50fe8c50197466a14",
-    "size": 3956288,
+    "after": "1b33ef3d16d76414e89591582655cb29291443c7d52a1ffdd7237177257e67de",
+    "size": 3956384,
     "delta": "03.o115",
-    "checksum": "fcc5f18f2a0bd241b276ce4ca75af264c6935a5e03e71d35ea9549c881c1fd06"
+    "checksum": "b6670c7940cc0cb427686ddd3a77b04853d037f86d834641236ee620b50cebf0"
   },
   {
     "path": "zone/common/frontend.ff",
     "before": "0647eab0dfa4081b07c4add75c6c64f4e775ddc1aec5d69b53e79661856b057f",
-    "after": "f4672e52e5f024a5c3fe2d9d66f95cb63023de1e2c2861eb9fd7db77a2810620",
-    "size": 47727104,
+    "after": "fc78be226a3b695ba2d717230244f199e35b853790ce9cea692c84036d7a1eef",
+    "size": 47727392,
     "delta": "04.o115",
-    "checksum": "f0d319ecdf2420199dd264bb4214319bdd7f1053fa62549ec28e71af3d6482ad"
+    "checksum": "eda0cb476a762db5c9078a56cccbc12db24a38155507f9b87c5dd317c72ddeaf"
   },
   {
     "path": "zone/common/patch_ui.ff",
     "before": "fb506272228f950601baeb119162ceb7afb12359622d551e19b00b0793cb18ca",
-    "after": "e551ea126bda05ef1ed527f26c570c237b7158688359c5aaf7ea58a29b7e9f3b",
-    "size": 846464,
+    "after": "92fe1b8764fb35bd255f9a0f316da80cedd34782fb999f4138a305cf43c14e98",
+    "size": 846720,
     "delta": "05.o115",
-    "checksum": "c336bc64335b37a8e6a4fe6e4861bce45eea1cc682596941c52885f54c08e28b"
+    "checksum": "fe8d426380f3d6bcac7862c8a695319ecc70e672ab7776ac11367fb9550bb3a4"
   },
   {
     "path": "zone/common/zombie_cod5_sumpf.ff",
@@ -66,10 +66,10 @@
   {
     "path": "zone/common/zombie_pentagon_patch.ff",
     "before": "26f19114037e7b111949de03bb594d407128362625b2f07d9f8dbfdceb637be7",
-    "after": "d3181c5dfe9336ea87a0886f486ecb1fbeab05b5ef6722eb97b79bd80acbce2e",
-    "size": 2165024,
+    "after": "1baa9b59d8d5e12e8bc1f053017a59fe665d93bee4950567161629b985ebcf28",
+    "size": 6942304,
     "delta": "08.o115",
-    "checksum": "f215cec720bfd7bdbd299e19f95ed556ce4ded0c4d34073eb004194de608f9a3"
+    "checksum": "2475aa80c7a5221a644cef446fcf55a72293b1b1f67d25352e8ce72276f8afdb"
   },
   {
     "path": "zone/common/zombie_theater_patch.ff",
@@ -248,11 +248,51 @@
     "checksum": "1ab13c5ec5018c16a155c3a87b496e4d638ccef0292d04c55d7a1c3373c1c063"
   },
   {
+    "path": "zone/common/code_post_gfx.ff",
+    "before": "5a9d05f7f8337819cd75ee7dfc61cfd4998c047898a19f2c2ae90cde3fcf089e",
+    "after": "90ff9a9f7cff07fd53f339f4702f8aca4a2fc107a2a89715ec319369b127eabe",
+    "size": 3624448,
+    "delta": "31.o115",
+    "checksum": "e4b465781e74e2661f62884c63b050d657cd1df77414d687ee43f7579f9eca68"
+  },
+  {
+    "path": "zone/common/zombie_pentagon.ff",
+    "before": "a3dbbd76f9049fa817d86250d0670e8e39cdaa30ed918530494f36d405da15cc",
+    "after": "fdcc0558df8961dfe1def131a30dc19c2611f1fd0876546f4ee2acbfee3ac7a7",
+    "size": 58507488,
+    "delta": "32.o115",
+    "checksum": "133362a7d41dbc5fd1601dbe076140294e0f28b4e4ec963d43aac42863ccc4f4"
+  },
+  {
+    "path": "zone/english/en_zombie_pentagon.ff",
+    "before": "1fab39925d52432908b815c1ead960407624c91bf4599a01ce0410703758eb8f",
+    "after": "1d79b5b0795a9b1f7c44f96e1c513348ccba83ab1d1d70e18ab2cd19ce07f94b",
+    "size": 1273312,
+    "delta": "33.o115",
+    "checksum": "31391a25b2c89a423ce0bd34c33cf5f10444e243bbe02be1c146fcde9792f125"
+  },
+  {
+    "path": "zone/english/en_patch.ff",
+    "before": "d1c9154755c5452bfef57b1a555fb7f943e1576d31c5e052e1d75a16508f6e28",
+    "after": "6a8a1f4a6a6a73106a1db7764e99a3b6db33ca964f957d761e9e2f569d871848",
+    "size": 12224,
+    "delta": "34.o115",
+    "checksum": "8946f1819e96a89ada12b23770055aa5365fb1201533ce23d327088a85edc3dd"
+  },
+  {
+    "path": "main/english/video/o115_classified_load.bik",
+    "before": null,
+    "after": "900701c1afa2bae871990eb7def89153f3382f207afe13fcd11f16401a2049fd",
+    "size": 5668164,
+    "delta": "35.o115",
+    "checksum": "71f021dc88396ae1474399c8475afd5baf30dcd4ab21c41132a78dc1738cb530"
+  },
+  {
     "path": "ampr_emu.index",
     "before": "f899918aa1805f84a54a737f582e143219a4c09ac887615208abe098cb7ab57b",
-    "after": "a206b9a17bf07f3a622e862ada52caeeb39018a576ea34f85a967982c310c254",
-    "size": 137520,
-    "delta": "31.o115",
-    "checksum": "70f2dc36aff4a12ceb17b0ad75fcbe4141be7d19527906f4e236d62201d203a5"
+    "after": "1202d2b68fc7c4729ff2d2ed43f09ce7a905b5b3ee0cbb74ea2df03e48c8ce57",
+    "size": 137592,
+    "delta": "36.o115",
+    "checksum": "f9ab02ef3c58cee4a425b06afaa65b749c1d76c52e16c6cf1d6658c3cbe49678"
   }
 ]

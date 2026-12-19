@@ -5,6 +5,12 @@ description: Current release highlights and the original R1–R211 test history.
 permalink: /changelog/
 ---
 
+## New in 1.0
+
+**Classified** sends Dempsey, Nikolai, Takeo and Richtofen to a dark Pentagon. Restore power, survive Hellhounds in red fog, and build a teleporter amplifier to escape. Select **Five** for the original crew, intro and Pentagon Thief.
+
+The installer adds a separate Classified intro and removes it during restore. The release omits developer controls for flight, invulnerability, points, weapons, doors, coordinates and quest parts.
+
 ## R414 · Vault escape and shared perks
 
 - **Call of the Dead** — Rescue Ultimis to grant all eight base perks to the team in solo, co-op and System Link. Keep playing with your perks or gather all living players at the sparking vault door. Face the door and hold **Use for 2 seconds** to end the match. Release early to cancel.

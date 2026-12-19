@@ -12,7 +12,7 @@ import zlib
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
-BACKUP = ".operation115-r414-backup"
+BACKUP = ".operation115-1.0-backup"
 
 
 def digest(data):
@@ -74,6 +74,10 @@ def apply(source, entry):
 def inspect(root, entry):
     rel = entry["path"]
     file = root / rel
+    if entry["before"] is None and not file.exists() and not file.is_symlink():
+        if not file.parent.is_dir():
+            raise ValueError("Missing video directory " + str(file.parent))
+        return None
     if not file.is_file() or file.resolve() != file:
         raise ValueError("Missing or linked file " + rel)
     h = digest(file.read_bytes())
@@ -96,7 +100,7 @@ def run(root, mode):
         states.append(inspect(root, e))
     stock = all(h == e["before"] for e, h in zip(entries, states))
     installed = all(h == e["after"] for e, h in zip(entries, states))
-    print("Folder status:", "retail" if stock else "R414" if installed else "mixed")
+    print("Folder status:", "retail" if stock else "1.0" if installed else "mixed")
     if mode == "check":
         if not (stock or installed):
             raise ValueError("Mixed folder. Run Restore with the original backup.")
@@ -117,16 +121,20 @@ def run(root, mode):
             path, copy = root / rel, backup / rel
             if copy.resolve() != copy:
                 raise ValueError("Linked backup path " + rel)
-            if copy.exists() or restoring:
+            added = e["before"] is None
+            if not added and (copy.exists() or restoring):
                 if digest(copy.read_bytes()) != e["before"]:
                     raise ValueError("Backup mismatch " + rel)
             if current == e[target]:
                 continue
             print("Preparing", rel, flush=True)
-            original = path.read_bytes()
-            if digest(original) != current:
+            if added and restoring:
+                jobs.append((e, path, current, None))
+                continue
+            original = path.read_bytes() if current is not None else b""
+            if current is not None and digest(original) != current:
                 raise ValueError("File changed during staging " + rel)
-            if not restoring and not copy.exists():
+            if not added and not restoring and not copy.exists():
                 copy.parent.mkdir(exist_ok=True, parents=True)
                 with copy.open("xb") as f:
                     f.write(original)
@@ -135,7 +143,8 @@ def run(root, mode):
             stage = Path(tmp) / rel
             stage.parent.mkdir(exist_ok=True, parents=True)
             stage.write_bytes(copy.read_bytes() if restoring else apply(original, e))
-            os.chmod(stage, path.stat().st_mode)
+            if current is not None:
+                os.chmod(stage, path.stat().st_mode)
             if digest(stage.read_bytes()) != e[target]:
                 raise ValueError("Verification failed " + rel)
             jobs.append((e, path, current, stage))
@@ -144,22 +153,35 @@ def run(root, mode):
             for e, path, current, stage in jobs:
                 if inspect(root, e) != current:
                     raise ValueError("Folder changed during patching")
-                old = stage.with_suffix(".previous")
-                shutil.copy2(path, old)
-                os.replace(stage, path)
+                if current is None:
+                    # Exclusive creation protects an intro added during staging.
+                    with path.open("xb") as output:
+                        moved.append((path, None))
+                        output.write(stage.read_bytes())
+                    continue
+                old = (Path(tmp) / e["path"]).with_suffix(".previous")
+                old.parent.mkdir(exist_ok=True, parents=True)
+                if stage is None:
+                    os.replace(path, old)
+                else:
+                    shutil.copy2(path, old)
+                    os.replace(stage, path)
                 moved.append((path, old))
             for e in entries:
                 if inspect(root, e) != e[target]:
                     raise ValueError("Final verification failed " + e["path"])
         except BaseException:
             for path, old in reversed(moved):
-                os.replace(old, path)
+                if old is None:
+                    path.unlink(missing_ok=True)
+                else:
+                    os.replace(old, path)
             raise
     print("Verified", len(entries), "files. Backup:", backup)
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Operation 115 R414 for PPSA34501 01.008.000")
+    parser = argparse.ArgumentParser(description="Operation 115 1.0 for PPSA34501 01.008.000")
     parser.add_argument("mode", choices=["install", "restore", "check"])
     parser.add_argument("folder", nargs="?")
     args = parser.parse_args()

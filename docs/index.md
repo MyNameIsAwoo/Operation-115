@@ -8,15 +8,25 @@ permalink: /
 <section class="hero">
   <p class="eyebrow">A FIELD GUIDE TO THE MOD</p>
   <h2>Classic Zombies.<br>New ways to survive.</h2>
-  <p>HOWL’s Operation 115 mod overhauls Zombies on the native PS5 version of <em>Call of Duty: Black Ops</em> with five independent Easter egg quests, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.</p>
-  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">R414 · Vault escape</span></div>
+  <p>HOWL’s Operation 115 mod overhauls Zombies on the native PS5 version of <em>Call of Duty: Black Ops</em> with solo and co-op Easter eggs, eight perk upgrades, and imported weapons with custom Pack-a-Punch variants. Each World at War map has its own Mystery Box pool. The mod requests 120 Hz output on compatible displays, uncaps the frame rate, and lets you adjust your field of view. Max Ammo now tops off loaded magazines, and split-screen returns to full screen when a player bleeds out.</p>
+  <div class="tag-row"><span class="tag">PS5 native port</span><span class="tag">PPSA34501</span><span class="tag">Version 01.008.000</span><span class="tag">1.0 · Classified</span></div>
 </section>
 
-**[Download R414](https://github.com/MyNameIsAwoo/Operation-115/releases/download/r414/Operation-115-R414.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+## Grand Scheme
 
-**New in R414** — Call of the Dead has an optional vault escape in solo, co-op and System Link. On Shangri-La, one Focusing Stone pickup grants all eight perks to the entire team.
+Grand Scheme is a Zombies campaign in development. The idea is to take the same Ultimis crew from one map to the next. Solve a map’s Easter egg, gather at the exit, and escape together to continue the story. In the prototype, escaping the vault on Call of the Dead takes the crew to Shangri-La.
+
+**Version 1.0 includes Classified as a standalone map.** Select Classified from the Zombies map list to play the Pentagon chapter. The full campaign and automatic transfer into Classified are still in development.
+
+**[Download 1.0](https://github.com/MyNameIsAwoo/Operation-115/releases/download/v1.0/Operation-115-1.0.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
+
+## New in 1.0
+
+**Classified** sends Dempsey, Nikolai, Takeo and Richtofen to a dark Pentagon. Restore power, survive Hellhounds in red fog, and build a teleporter amplifier to escape. Select **Five** for the original crew, intro and Pentagon Thief.
 
 Solo players get a random character on Shi No Numa, Der Riese, Kino der Toten, Ascension and Shangri-La. Any character can finish those quests solo. On Moon, solo players start as Richtofen with the Golden Rod and Focusing Stone already combined. Moon’s co-op prerequisites are unchanged.
+
+[Classified walkthrough]({{ "/maps/five/" | relative_url }})
 
 ## What’s in the project
 
