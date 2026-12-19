@@ -42,27 +42,7 @@ On Linux or macOS run `python3 installer.py check "/path/to/PPSA34501"` from the
 
 ## Easter egg walkthroughs
 
-[Classified guide](docs/maps/five.md) · [Moon guide](docs/maps/moon.md)
-
 Choose any map to start. Expand a guide for spoilers, including the reward and how the match ends. **Use** means the interact button (□ on PlayStation).
-
-<details>
-<summary><strong>Classified — Pentagon escape</strong></summary>
-
-The first Hellhound wave arrives on round 4, 5 or 6, even with the power off. Expect another wave every four or five rounds. The red light and fog lift when the last dog dies.
-
-### Build the teleporter amplifier
-
-Look for sparks near the floor. Face each part and hold **Use** for one second. You can collect the parts in any order once they appear.
-
-1. **Teleporter pad** — Turn on power in the labs. Search the lower War Room floor. The pad appears at one of 12 locations.
-2. **Wiring** — Activate either electric trap on the starting floor. Pick up the wiring that drops on your side of the trap.
-3. **Signal amplifier** — Open all three lab rooms. Search the labs for a sparking component at one of 12 locations.
-4. **Assembly** — Face the sparking main teleporter in the lower War Room. Hold **Use** for two seconds to install the parts you have. You can make several trips or install all three together.
-
-Once the teleporter turns blue, the team receives all eight base perks. Keep playing or gather all living players near the teleporter. Revive anyone who is down, release **Use**, then hold it again for two seconds to depart. Choose **travel to Groom Lake** only when everyone is ready. **Departure ends the match** without loading another map.
-
-</details>
 
 <details>
 <summary><strong>Shi No Numa — Dear Diary…</strong></summary>
@@ -214,6 +194,24 @@ Once the teleporter turns blue, the team receives all eight base perks. Keep pla
 | — | **Escape** | **Optional.** Gather everyone on the spawn pad. Hold Use for **0.5 seconds**. The same player fires either Baby Gun within **1 second** of the sparks. Lightning continues until Game Over. |
 
 [Tablet and gong locations](https://steamcommunity.com/sharedfiles/filedetails/?id=2461194923) · Use the 1.0 player counts above.
+
+</details>
+
+<details>
+<summary><strong>Classified — Pentagon escape</strong></summary>
+
+The first Hellhound wave arrives on round 4, 5 or 6, even with the power off. Expect another wave every four or five rounds. The red light and fog lift when the last dog dies.
+
+### Build the teleporter amplifier
+
+Look for sparks near the floor. Face each part and hold **Use** for one second. You can collect the parts in any order once they appear.
+
+1. **Teleporter pad** — Turn on power in the labs. Search the lower War Room floor. The pad appears at one of 12 locations.
+2. **Wiring** — Activate either electric trap on the starting floor. Pick up the wiring that drops on your side of the trap.
+3. **Signal amplifier** — Open all three lab rooms. Search the labs for a sparking component at one of 12 locations.
+4. **Assembly** — Face the sparking main teleporter in the lower War Room. Hold **Use** for two seconds to install the parts you have. You can make several trips or install all three together.
+
+Once the teleporter turns blue, the team receives all eight base perks. Keep playing or gather all living players near the teleporter. Revive anyone who is down, release **Use**, then hold it again for two seconds to depart. Choose **travel to Groom Lake** only when everyone is ready. **Departure ends the match** without loading another map.
 
 </details>
 
