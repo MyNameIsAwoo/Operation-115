@@ -14,9 +14,18 @@ permalink: /
 
 ## Grand Scheme
 
-Grand Scheme is a Zombies campaign in development. The idea is to take the same Ultimis crew from one map to the next. Solve a map’s Easter egg, gather at the exit, and escape together to continue the story. In the prototype, escaping the vault on Call of the Dead takes the crew to Shangri-La.
+Grand Scheme is a Zombies campaign in development. The planned route follows Ultimis across eight maps.
 
-**Version 1.0 includes Classified as a standalone map.** Select Classified from the Zombies map list to play the Pentagon chapter. The full campaign and automatic transfer into Classified are still in development.
+| Chapter | Map |
+| ---: | --- |
+| 1 | Shi No Numa |
+| 2 | Der Riese |
+| 3 | Kino der Toten |
+| 4 | Ascension |
+| 5 | Call of the Dead |
+| 6 | Shangri-La |
+| 7 | Classified |
+| 8 | Moon |
 
 **[Download 1.0](https://github.com/MyNameIsAwoo/Operation-115/releases/download/v1.0/Operation-115-1.0.zip)** · [Install, restore and video settings]({{ "/notes/" | relative_url }})
 
