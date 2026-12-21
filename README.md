@@ -213,7 +213,7 @@ Look for sparks near the floor. Face each part and hold **Use** for one second. 
 | 3 | **Signal amplifier** | Open all three lab rooms. Search the labs for a sparking component at one of 12 locations. |
 | 4 | **Assembly** | Face the sparking main teleporter in the lower War Room. Hold **Use** for two seconds to install the parts you have. You can make several trips or install all three together. |
 | — | **Reward** | Once the teleporter turns blue, the team receives all eight base perks. |
-| — | **Escape** | **Optional.** Gather all living players near the teleporter and revive anyone who is down. Release **Use**, then hold it again for **two seconds** at the **travel to Groom Lake** prompt. **Departure ends the match** without loading another map. |
+| — | **Escape** | **Optional.** Gather all living players near the teleporter and revive anyone who is down. Release **Use**, then hold it again for **two seconds** at the **travel to Groom Lake** prompt. **Departure ends the match**  |
 
 </details>
 
