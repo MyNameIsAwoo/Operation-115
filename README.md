@@ -162,7 +162,7 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 | 8 | **Send a human up the beam** | At the base of the lighthouse, turn a zombie into a human with the V-R11. Once the human enters the green beam, deal enough damage to down them before they reach the top. |
 | 9 | **Deliver the Golden Rod** | Collect it at the bottom of the stairs and send it through the tube beside the metal door. Let the crew finish speaking, then knife the sparking fuse box. |
 | — | **Reward** | Everyone gets all eight base perks. A Wunderwaffe drops outside the door. Upgrades stay active. Downed players get missing perks on return. Free Quick Revive uses no solo purchase. |
-| — | **Escape** | Keep playing with your perks or gather all living players at the sparking vault door. Face the door and hold **Use for 2 seconds** to end the match. Release early to cancel. |
+| — | **Escape** | Keep playing with your perks or gather all living players at the sparking vault door. Face the door and hold **Use for 2 seconds** to end the match. |
 
 [Generator, radio and foghorn photos](https://codzmwiki.com/guides/bo1-call-of-the-dead) · [Co-op puzzle reference](https://steamcommunity.com/sharedfiles/filedetails/?id=2910967826)
 
@@ -191,7 +191,7 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 | 10 | **Shrink the meteor** | Shoot the crystal above the mud maze with the Fractalizer. The shot bounces toward the meteor above Pack-a-Punch. |
 | 11 | **Collect the Focusing Stone** | Climb the Pack-a-Punch stairs and use the wall to give Brock and Gary the dynamite. Once the blast clears, reopen the stairs and take the stone from the altar. |
 | — | **Reward** | When one player takes the Focusing Stone, everyone gets all eight base perks and keeps them after going down. Only the player who picks it up carries the stone. |
-| — | **Escape** | **Optional.** Gather everyone on the spawn pad. Hold Use for **0.5 seconds**. The same player fires either Baby Gun within **1 second** of the sparks. Lightning continues until Game Over. |
+| — | **Escape** | **Optional.** Gather everyone on the spawn pad. Hold Use for **0.5 seconds**. The same player fires either Baby Gun within **1 second** of the sparks to end the match.
 
 [Tablet and gong locations](https://steamcommunity.com/sharedfiles/filedetails/?id=2461194923) · Use the 1.0 player counts above.
 
