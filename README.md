@@ -93,7 +93,7 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 | 6 | **Reset the breakers** | Count the red flashes on each lamp. Hold Use at the switches in order from **one flash to four**. Green confirms a correct switch. A mistake sends you back to one. The order changes each match. |
 | 7 | **Place the diary** | Follow the blue glow near the teleporter. Face the spot and hold Use for **one second**. Power returns and Griffin Station lights up. |
 | — | **Reward** | All eight base perks for the team. |
-| — | **Escape** | **Optional.** Gather on the Moon pad. Hold Use for **0.5 seconds**. The same player fires either Wunderwaffe within **1 second** of the sparks. Stay on the pad. Release Use and retry if needed. The match ends without loading Moon. |
+| — | **Escape** | **Optional.** Gather on the Moon pad. Hold Use for **0.5 seconds**. The same player fires either Wunderwaffe within **1 second** of the sparks. Stay on the pad. Release Use and retry if needed. The match ends. |
 
 [Fly Trap location photos](https://codzmwiki.com/guides/bo1-der-riese)
 
