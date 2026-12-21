@@ -4,7 +4,7 @@ Operation 115 overhauls Zombies on the native PS5 version of **Call of Duty: Bla
 
 ## Grand Scheme
 
-Grand Scheme is a Zombies campaign in development. The planned route follows Ultimis across eight maps.
+Grand Scheme is a Zombies campaign in development. The current route follows Ultimis across eight maps.
 
 | Chapter | Map |
 | ---: | --- |
