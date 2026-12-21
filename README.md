@@ -66,7 +66,7 @@ Choose any map to start. Expand a guide for spoilers, including the reward and h
 | 10 | **Fill the tube** | Place the tube near the meteor. Use the upgraded Wunderwaffe to kill zombies near the meteor or tube. You need **40 kills solo**, plus **10 for each additional player**. Once the meteor turns blue, shoot it with the upgraded Wunderwaffe. Wait for the tube to fill, then collect it. |
 | 11 | **Charge the diary** | Place the full tube and diary on the desk. Use the center of the desk, then take the diary when it pulses blue. The horde begins immediately. |
 | — | **Reward** | All standing players get all eight base perks. |
-| — | **Escape** | The diary carrier can hold Use on the powered pad for **1.5 seconds** to end the match. Stay longer to fight the horde. |
+| — | **Escape** | The diary carrier can hold Use on the powered pad for **1.5 seconds** to end the match. Stay longer to fight the horde akin to No Man's Land on Moon. |
 
 </details>
 
